@@ -1006,3 +1006,13 @@ html:not(.is-loaded) body{overflow:hidden}
   .hero__media img,.hero__vid{object-position:74% 50%}
   .hero__shade{background:linear-gradient(180deg,rgba(6,18,29,.55) 0%,rgba(6,18,29,0) 16%,rgba(6,18,29,.08) 28%,rgba(6,18,29,.8) 42%,var(--night) 52%)}
 }
+
+/* hero başlık v4: daha küçük, zarif tipografi */
+.hero__title{font-size:clamp(34px,4.1vw,62px);line-height:1.08;letter-spacing:-.032em;font-weight:700;margin:0 0 18px;max-width:none;color:#F7FAFC;text-shadow:0 2px 28px rgba(6,18,29,.55);text-wrap:balance}
+.hero__t1,.hero__t2{display:block}
+.hero__t2{font-weight:500;color:rgba(240,246,250,.9)}
+.hero__title em{font-size:1.1em;letter-spacing:-.012em;line-height:1;padding-right:.04em;
+  background:linear-gradient(100deg,#F8E3B4 0%,#EBBE78 45%,#D99A4E 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+  text-shadow:none;filter:drop-shadow(0 2px 14px rgba(6,18,29,.45))}
+.hero__lead{font-size:clamp(15px,1.15vw,17px);max-width:500px;line-height:1.65;color:#D3E0EB}
+@media (max-width:820px){.hero__title{font-size:clamp(30px,8.4vw,40px);line-height:1.1;margin:0}}
