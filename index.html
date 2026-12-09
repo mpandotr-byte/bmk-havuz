@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BMK Havuz | Sivas Havuz Yapımı – Havuzunu Tasarla, Fiyatını Anında Gör</title>
+<meta name="description" content="BMK Havuz: Sivas merkezli havuz, sauna, hamam ve spa yapımı. 3D havuz tasarlayıcı ile ölçü, kaplama ve ekipmanı seçin, tahmini fiyatınızı anında görün. 2019'dan beri 70+ havuz, 25+ il.">
+<meta name="theme-color" content="#0A1F33">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://bmkhavuz.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="BMK Havuz – Havuzunu tasarla, fiyatını anında gör">
+<meta property="og:description" content="3D havuz tasarlayıcı: ölçü, form, kaplama ve ekipmanı seçin; tahmini fiyat aralığını hemen görün. Sivas ve tüm Türkiye.">
+<meta property="og:image" content="https://bmkhavuz.com/wp-content/uploads/2025/01/9-1536x1536.jpg">
+<meta property="og:url" content="https://bmkhavuz.com/">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://bmkhavuz.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=19">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/brand/icon-192.png">
+<link rel="apple-touch-icon" href="assets/brand/icon-180.png">
+<link rel="preload" as="image" href="assets/brand/logo3d-poster.webp?v=2">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "BMK Havuz",
+  "alternateName": "BMK Havuz Sauna Spa",
+  "url": "https://bmkhavuz.com/",
+  "image": "https://bmkhavuz.com/wp-content/uploads/2025/01/9-1536x1536.jpg",
+  "telephone": "+90-346-226-26-56",
+  "email": "info@bmkhavuz.com",
+  "priceRange": "₺₺₺",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Gültepe Mah. Metanet Sok. Toptancılar Sitesi No:1",
+    "addressLocality": "Merkez",
+    "addressRegion": "Sivas",
+    "postalCode": "58080",
+    "addressCountry": "TR"
+  },
+  "areaServed": ["Sivas", "Türkiye"],
+  "sameAs": ["https://www.instagram.com/bmkhavuz/"],
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Yüzme havuzu yapımı"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sauna yapımı"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Hamam yapımı"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Havuz bakım ve servis"}}
+  ]
+}
+</script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+
+<a class="skip" href="#tasarla">Havuz tasarlayıcıya geç</a>
+
+<!-- Açılış animasyonu -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__in">
+    <div class="logovid" id="logoFill"><img src="assets/brand/logo3d-poster.webp?v=2" alt="" width="1280" height="720"><img class="logovid__full" src="assets/brand/logo3d-full.webp?v=2" alt="BMK Havuz" width="1280" height="720"><video id="loaderVid" muted playsinline preload="auto" disablepictureinpicture tabindex="-1"><source src="assets/brand/logo3d.webm?v=2" type="video/webm"><source src="assets/brand/logo3d.mp4?v=2" type="video/mp4"></video></div>
+    <div class="loader__bar"><span id="loaderFill"></span></div>
+    <div class="loader__pct"><span id="loaderPct">0</span>%</div>
+  </div>
+  <svg class="loader__wave" viewBox="0 0 1440 320" preserveAspectRatio="none"><path d="M0 160c120-40 240-40 360 0s240 40 360 0 240-40 360 0 240 40 360 0v160H0z"/></svg>
+</div>
+
+<!-- ============ ÜST MENÜ ============ -->
+<header class="nav" id="top">
+  <div class="nav__in">
+    <a href="#top" class="brand" aria-label="BMK Havuz ana sayfa">
+      <img class="brand__logo" src="assets/brand/logo-480.webp" alt="BMK Havuz" width="480" height="237">
+    </a>
+    <nav class="nav__links" aria-label="Ana menü">
+      <a href="#tasarla">Havuzunu Tasarla</a>
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#projeler">Referanslar</a>
+      <a href="#surec">Süreç</a>
+      <a href="#sss">SSS</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav__tel" href="tel:+903462262656"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>0346 226 26 56</a>
+      <a class="btn btn--sm btn--accent" href="#tasarla">Fiyat Al</a>
+      <button class="nav__burger" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__media">
+    <picture>
+      <source media="(max-width:820px)" srcset="assets/hero/pool-1400.webp">
+      <source srcset="assets/hero/pool-1400.webp 1400w, assets/hero/pool-2400.webp 2400w" sizes="100vw">
+      <img src="assets/hero/pool-2400.webp" alt="Gün batımında şelaleli, aydınlatmalı sonsuzluk havuzu (temsili görsel)" width="2400" height="1340" fetchpriority="high">
+    </picture>
+    <video class="hero__vid" id="heroVid" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+  </div>
+  <div class="hero__shade"></div>
+  <div class="wrap hero__in">
+    <div class="hero__copy">
+      <p class="eyebrow eyebrow--light"><span class="dot"></span>Sivas merkezli · Türkiye geneli havuz, sauna ve hamam</p>
+      <h1 class="hero__title">Havuzunuzu <em>tasarlayın.</em><br>Fiyatını <em>anında</em> görün.</h1>
+      <p class="hero__lead">Ölçüyü, formu, kaplamayı ve ekipmanı seçin; havuzunuz 3D olarak önünüzde şekillensin. Tahmini maliyetiniz kalem kalem hesaplansın — keşif ve kesin teklif bizden.</p>
+      <div class="hero__actions">
+        <a class="btn btn--accent btn--lg" href="#tasarla">Havuzumu Tasarla <span aria-hidden="true">→</span></a>
+        <a class="btn btn--glass btn--lg" href="https://wa.me/905076855835?text=Merhaba%20BMK%20Havuz%2C%20havuz%20yap%C4%B1m%C4%B1%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.4-.7a11.6 11.6 0 0 1-4.6-4.1c-.4-.6-1-1.7-1-3.2a3.4 3.4 0 0 1 1.1-2.6 1.2 1.2 0 0 1 .8-.4h.6c.2 0 .5 0 .7.6l1 2.4a.7.7 0 0 1 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7a8.4 8.4 0 0 0 1.6 2 7.6 7.6 0 0 0 2.3 1.4c.3.1.5.1.7-.1l1-1.2c.2-.3.5-.3.8-.2l2.3 1.1c.3.2.6.2.6.4a2.6 2.6 0 0 1-.2 1.3z"/></svg>
+        WhatsApp ile Yazın</a>
+      </div>
+      <ul class="hero__stats" aria-label="BMK Havuz rakamlarla">
+        <li><b data-count="70">70</b><span>+ havuz projesi</span></li>
+        <li><b data-count="25">25</b><span>+ ilde uygulama</span></li>
+        <li><b>2019</b><span>’dan beri teslim</span></li>
+        <li><b data-count="24">24</b><span>GSB havuzu (2022)</span></li>
+      </ul>
+    </div>
+
+    <form class="hq" id="heroQuick" aria-label="Hızlı fiyat hesabı" onsubmit="return false">
+      <div class="hq__head"><b>Hızlı fiyat</b><span>3 seçim, anında tahmini bütçe</span></div>
+      <fieldset class="hq__f"><legend>Havuz ölçüsü</legend>
+        <div class="hq__opts" data-k="size">
+          <button type="button" data-v="6x3">6×3 m</button>
+          <button type="button" data-v="8x4" class="is-on">8×4 m</button>
+          <button type="button" data-v="10x4">10×4 m</button>
+          <button type="button" data-v="12x5">12×5 m</button>
+        </div>
+      </fieldset>
+      <fieldset class="hq__f"><legend>Sistem</legend>
+        <div class="hq__opts" data-k="system">
+          <button type="button" data-v="skimmer" class="is-on">Skimmerli</button>
+          <button type="button" data-v="overflow">Taşmalı</button>
+        </div>
+      </fieldset>
+      <fieldset class="hq__f"><legend>Konum</legend>
+        <div class="hq__opts" data-k="place">
+          <button type="button" data-v="out" class="is-on">Açık</button>
+          <button type="button" data-v="in">Kapalı</button>
+        </div>
+      </fieldset>
+      <div class="hq__res" aria-live="polite">
+        <span class="hq__lbl">Tahmini bütçe</span>
+        <b class="hq__price" id="hqPrice">Hesaplanıyor…</b>
+        <span class="hq__meta" id="hqMeta">Betonarme · porselen kaplama · LED dahil</span>
+      </div>
+      <button type="button" class="btn btn--accent hq__go" id="hqGo">3D’de tasarla <span aria-hidden="true">→</span></button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ GÜVEN ŞERİDİ ============ -->
+<section class="trust" id="guven" aria-label="Referanslar">
+  <div class="trust__in">
+    <p class="trust__lbl">Güvenle çalıştıkları</p>
+    <div class="marquee">
+      <ul class="trust__list">
+        <li><b>Gençlik ve Spor Bakanlığı</b><span>“Yüzme Bilmeyen Kalmasın” · 25 il</span></li>
+        <li><b>Batı Koleji</b><span>Okul yüzme havuzu · Sivas</span></li>
+        <li><b>Double Comfort Sitesi</b><span>16 adet havuz · Sivas</span></li>
+        <li><b>Elitra Sitesi</b><span>5 adet havuz · Sivas</span></li>
+        <li><b>Serapool Porselen</b><span>Kaplama çözüm ortağı</span></li>
+        <li><b>Van · Ağrı · Mardin</b><span>Bölge projeleri</span></li>
+        <li><b>Nevşehir · Konya · K.Maraş</b><span>Havuz ve gölet</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KAYDIRMALI İNŞA HİKÂYESİ ============ -->
+<section class="story" id="insa" aria-labelledby="story-t">
+  <div class="story__sticky">
+    <div class="story__canvas" id="story3d" role="img" aria-label="Kaydırdıkça adım adım inşa edilen 3D havuz"></div>
+    <div class="story__shade"></div>
+    <div class="story__ui wrap-wide">
+      <p class="eyebrow eyebrow--light story__eyebrow"><span class="dot"></span><span id="story-t">Bir BMK havuzu nasıl doğar?</span></p>
+      <div class="story__slides">
+        <article class="story__slide is-on"><span class="story__n">01 — Kazı</span><h2>Her havuz <em>zeminden</em> başlar.</h2><p>Arazi ölçülür, zemin incelenir, kazı santim santim planlanır. Eğim, drenaj ve tesisat güzergâhı en baştan çizilir.</p></article>
+        <article class="story__slide"><span class="story__n">02 — Betonarme</span><h2>Ömürlük bir <em>iskelet.</em></h2><p>Statik projeye göre demir donatı ve su geçirimsiz katkılı beton. Sivas kışına, don-çözülmeye dayanacak gövde.</p></article>
+        <article class="story__slide"><span class="story__n">03 — Kaplama</span><h2>Detayda <em>ustalık.</em></h2><p>Çok katmanlı yalıtımın üstüne Serapool porselen, cam mozaik ya da liner. Traverten, mermer veya granit tutamaklar.</p></article>
+        <article class="story__slide"><span class="story__n">04 — Su</span><h2>Kristal <em>berraklık.</em></h2><p>Filtrasyon, dengeli sirkülasyon ve otomatik dozajlama. Taşmalı sistemde su, kenarla aynı çizgide bir ayna olur.</p></article>
+        <article class="story__slide"><span class="story__n">05 — Teslim</span><h2>İlk kulaç <em>sizin.</em></h2><p>LED aydınlatma, ısı pompası, şelale… Devreye alma, eğitim ve bakımla anahtar teslim.</p><a class="btn btn--accent" href="#tasarla">Kendi havuzunu tasarla →</a></article>
+      </div>
+      <ol class="story__rail" aria-label="İnşa aşamaları">
+        <li class="is-on"><button type="button">Kazı</button></li><li><button type="button">Betonarme</button></li><li><button type="button">Kaplama</button></li><li><button type="button">Su</button></li><li><button type="button">Teslim</button></li>
+        <span class="story__track" aria-hidden="true"><span class="story__fill"></span></span>
+      </ol>
+      <div class="story__pct" aria-hidden="true"><b id="storyPct">0</b><span>% tamamlandı</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HAVUZ TASARLAYICI ============ -->
+<section class="cfg" id="tasarla" aria-labelledby="cfg-title">
+  <div class="wrap">
+    <div class="sec-head sec-head--split">
+      <div>
+        <p class="eyebrow"><span class="dot"></span>3D Havuz Tasarlayıcı</p>
+        <h2 id="cfg-title" class="h2">Kendi havuzunu <em>tasarla</em>, fiyatını gör.</h2>
+      </div>
+      <p class="sec-lead">5 adımda havuzunuzu oluşturun. Her seçim 3D modele ve maliyet hesabına anında yansır. Tasarımınızı tek tıkla bize gönderin; 24 saat içinde keşif randevusu için dönüş yapalım.</p>
+    </div>
+  </div>
+
+  <div class="cfg__app wrap-wide">
+    <!-- 3D görünüm -->
+    <div class="cfg__stage">
+      <div class="cfg__canvas" id="pool3d" aria-label="Havuzun 3D önizlemesi" role="img">
+        <div class="cfg__loading" id="cfgLoading"><span class="spin"></span>3D önizleme hazırlanıyor…</div>
+      </div>
+      <figure class="cfg__photo" id="cfgPhoto" aria-hidden="true">
+        <img id="cfgPhotoImg" alt="" decoding="async">
+        <figcaption><span id="cfgPhotoCap">Temsili gerçekçi görsel</span><button type="button" class="cfg__photo-btn" id="photoTo3d">3D modelde düzenle →</button></figcaption>
+      </figure>
+      <div class="cfg__toolbar" role="toolbar" aria-label="Görünüm">
+        <button class="tbtn is-on" data-view="persp" title="Perspektif görünüm">Perspektif</button>
+        <button class="tbtn" data-view="top" title="Üstten görünüm">Üstten</button>
+        <button class="tbtn" data-view="eye" title="Göz hizası">Göz hizası</button>
+        <button class="tbtn tbtn--photo" id="photoBtn" title="Bu şablonun gerçekçi görseli" hidden>Gerçekçi görsel</button>
+        <span class="tbtn-sep"></span>
+        <button class="tbtn tbtn--icon" id="dayNight" aria-pressed="false" title="Gece / gündüz">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+          <span class="dn-lbl">Gece</span>
+        </button>
+        <button class="tbtn tbtn--icon" id="dimToggle" aria-pressed="true" title="Ölçüleri göster/gizle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8v8M21 8v8M3 12h18M7 9l-4 3 4 3M17 9l4 3-4 3" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Ölçüler</span>
+        </button>
+      </div>
+      <div class="cfg__facts" aria-live="polite">
+        <div><span>Su yüzeyi</span><b id="fArea">–</b></div>
+        <div><span>Su hacmi</span><b id="fVol">–</b></div>
+        <div><span>Kaplama alanı</span><b id="fClad">–</b></div>
+        <div><span>Yapım süresi</span><b id="fTime">–</b></div>
+      </div>
+      <p class="cfg__hint">Sürükleyerek döndürün · iki parmakla / tekerlekle yakınlaştırın</p>
+    </div>
+
+    <!-- Seçenek paneli -->
+    <div class="cfg__panel">
+      <ol class="steps" role="tablist" aria-label="Tasarım adımları">
+        <li><button role="tab" class="step is-on" data-step="0" aria-selected="true"><i>1</i>Form</button></li>
+        <li><button role="tab" class="step" data-step="1" aria-selected="false"><i>2</i>Sistem</button></li>
+        <li><button role="tab" class="step" data-step="2" aria-selected="false"><i>3</i>Kaplama</button></li>
+        <li><button role="tab" class="step" data-step="3" aria-selected="false"><i>4</i>Ekipman</button></li>
+        <li><button role="tab" class="step" data-step="4" aria-selected="false"><i>5</i>Teklif</button></li>
+      </ol>
+
+      <form id="cfgForm" class="cfg__form" novalidate>
+        <!-- ADIM 1 -->
+        <fieldset class="pane is-on" data-pane="0">
+          <legend class="pane__t">Form ve ölçüler</legend>
+          <div class="field">
+            <span class="field__l">Hazır başlangıç</span>
+            <div class="chips" id="presets">
+              <button type="button" class="chip" data-preset="villa">Villa 8×4</button>
+              <button type="button" class="chip" data-preset="infinity">Taşmalı 10×4</button>
+              <button type="button" class="chip" data-preset="kids">Bahçe 5×3</button>
+              <button type="button" class="chip" data-preset="site">Site 15×7</button>
+              <button type="button" class="chip" data-preset="semi">Yarı olimpik 25×12,5</button>
+            </div>
+          </div>
+          <div class="field">
+            <span class="field__l">Havuz formu</span>
+            <div class="tiles tiles--4" role="radiogroup">
+              <label class="tile"><input type="radio" name="shape" value="rect" checked><span class="tile__ic"><svg viewBox="0 0 40 28"><rect x="3" y="4" width="34" height="20" rx="1.5"/></svg></span><span class="tile__t">Dikdörtgen</span></label>
+              <label class="tile"><input type="radio" name="shape" value="lshape"><span class="tile__ic"><svg viewBox="0 0 40 28"><path d="M3 4h34v11H18v9H3z"/></svg></span><span class="tile__t">L tipi</span></label>
+              <label class="tile"><input type="radio" name="shape" value="oval"><span class="tile__ic"><svg viewBox="0 0 40 28"><rect x="3" y="4" width="34" height="20" rx="10"/></svg></span><span class="tile__t">Oval</span></label>
+              <label class="tile"><input type="radio" name="shape" value="free"><span class="tile__ic"><svg viewBox="0 0 40 28"><path d="M6 9c3-6 12-5 15-1s5 3 9 1 8 4 5 10-12 7-16 4-7-1-10 0-6-8-3-14z"/></svg></span><span class="tile__t">Serbest form</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <label class="field__l" for="len">Uzunluk <output id="lenO">8,0 m</output></label>
+            <input type="range" id="len" name="len" min="3" max="25" step="0.5" value="8">
+          </div>
+          <div class="field">
+            <label class="field__l" for="wid">Genişlik <output id="widO">4,0 m</output></label>
+            <input type="range" id="wid" name="wid" min="2" max="12.5" step="0.5" value="4">
+          </div>
+          <div class="field field--2">
+            <div>
+              <label class="field__l" for="dmin">Sığ uç derinliği <output id="dminO">1,20 m</output></label>
+              <input type="range" id="dmin" name="dmin" min="0.6" max="2" step="0.05" value="1.2">
+            </div>
+            <div>
+              <label class="field__l" for="dmax">Derin uç derinliği <output id="dmaxO">1,60 m</output></label>
+              <input type="range" id="dmax" name="dmax" min="0.6" max="2.5" step="0.05" value="1.6">
+            </div>
+          </div>
+          <div class="field">
+            <span class="field__l">Konum</span>
+            <div class="seg" role="radiogroup">
+              <label><input type="radio" name="place" value="out" checked><span>Açık havuz</span></label>
+              <label><input type="radio" name="place" value="in"><span>Kapalı havuz</span></label>
+            </div>
+            <p class="note" id="placeNote" hidden>Kapalı havuzlarda nem alma (dehumidifikasyon) sistemi zorunludur; hesaba otomatik eklendi. Bina/çatı maliyeti dahil değildir.</p>
+          </div>
+        </fieldset>
+
+        <!-- ADIM 2 -->
+        <fieldset class="pane" data-pane="1">
+          <legend class="pane__t">Yapı ve su sistemi</legend>
+          <div class="field">
+            <span class="field__l">Yapı tipi</span>
+            <div class="tiles tiles--2" role="radiogroup">
+              <label class="tile tile--txt"><input type="radio" name="build" value="concrete" checked><span class="tile__t">Betonarme</span><span class="tile__d">Statik projeli, ömürlük gövde. Her form ve ölçü mümkün.</span></label>
+              <label class="tile tile--txt"><input type="radio" name="build" value="prefab"><span class="tile__t">Prefabrik panel</span><span class="tile__d">Hızlı kurulum, ekonomik. Liner kaplama ile.</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <span class="field__l">Su sistemi</span>
+            <div class="tiles tiles--2" role="radiogroup">
+              <label class="tile tile--txt"><input type="radio" name="system" value="skimmer" checked><span class="tile__t">Skimmerli</span><span class="tile__d">Su seviyesi kenardan ~15 cm aşağıda. Ekonomik ve pratik.</span></label>
+              <label class="tile tile--txt"><input type="radio" name="system" value="overflow"><span class="tile__t">Taşmalı (ızgaralı)</span><span class="tile__d">Su kenarla aynı seviyede, ayna etkisi. Denge tankı ile.</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <span class="field__l">Giriş / basamak</span>
+            <div class="tiles tiles--3" role="radiogroup">
+              <label class="tile tile--txt"><input type="radio" name="steps" value="ladder" checked><span class="tile__t">Paslanmaz merdiven</span></label>
+              <label class="tile tile--txt"><input type="radio" name="steps" value="wide"><span class="tile__t">Geniş basamak</span></label>
+              <label class="tile tile--txt"><input type="radio" name="steps" value="corner"><span class="tile__t">Köşe basamak</span></label>
+            </div>
+          </div>
+          <p class="note" id="prefabNote" hidden>Prefabrik panel havuzlar liner kaplama ile uygulanır; kaplama adımı buna göre ayarlandı.</p>
+        </fieldset>
+
+        <!-- ADIM 3 -->
+        <fieldset class="pane" data-pane="2">
+          <legend class="pane__t">İç kaplama ve çevre</legend>
+          <div class="field">
+            <span class="field__l">İç kaplama</span>
+            <div class="tiles tiles--2" role="radiogroup" id="finishTiles">
+              <label class="tile tile--txt"><input type="radio" name="finish" value="liner"><span class="tile__t">Liner (PVC membran)</span><span class="tile__d">Ekonomik, su sızdırmaz, hızlı uygulama.</span></label>
+              <label class="tile tile--txt"><input type="radio" name="finish" value="p1225" checked><span class="tile__t">Porselen 12×25</span><span class="tile__d">Klasik havuz porseleni, dona dayanıklı.</span></label>
+              <label class="tile tile--txt"><input type="radio" name="finish" value="p3366"><span class="tile__t">Porselen 33×66</span><span class="tile__d">Büyük ebat, modern ve az derzli görünüm.</span></label>
+              <label class="tile tile--txt"><input type="radio" name="finish" value="mosaic"><span class="tile__t">Cam mozaik</span><span class="tile__d">Işıltılı, premium görünüm, serbest formlara ideal.</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <span class="field__l">Renk <output id="colorName"></output></span>
+            <div class="swatches" id="swatches" role="radiogroup" aria-label="Kaplama rengi"></div>
+          </div>
+          <div class="field">
+            <span class="field__l">Tutamak ve çevre kaplama <output id="toneName"></output></span>
+            <div class="copgrid" id="tones" role="radiogroup" aria-label="Tutamak ve çevre kaplama"></div>
+          </div>
+          <div class="field">
+            <label class="field__l" for="deck">Havuz çevresi kaplama genişliği <output id="deckO">1,5 m</output></label>
+            <input type="range" id="deck" name="deck" min="0.5" max="4" step="0.25" value="1.5">
+          </div>
+        </fieldset>
+
+        <!-- ADIM 4 -->
+        <fieldset class="pane" data-pane="3">
+          <legend class="pane__t">Ekipman ve konfor</legend>
+          <div class="extras" id="extras">
+            <label class="ex"><input type="checkbox" name="ex" value="led" checked><span class="ex__b"><b>LED su altı aydınlatma</b><small id="ledCount">Adet ölçüye göre</small></span><i class="ex__p" data-price="led"></i></label>
+            <div class="sub" id="ledColors" role="radiogroup" aria-label="LED rengi">
+              <label><input type="radio" name="ledc" value="white"><span style="--c:#FFF4D6"></span>Sıcak beyaz</label>
+              <label><input type="radio" name="ledc" value="blue" checked><span style="--c:#39B8FF"></span>Mavi</label>
+              <label><input type="radio" name="ledc" value="cyan"><span style="--c:#3FE0D0"></span>Turkuaz</label>
+              <label><input type="radio" name="ledc" value="green"><span style="--c:#4BE28A"></span>Yeşil</label>
+              <label><input type="radio" name="ledc" value="magenta"><span style="--c:#E45BD8"></span>Mor</label>
+              <label><input type="radio" name="ledc" value="rgb"><span style="--c:conic-gradient(#ff4d6d,#ffd166,#06d6a0,#118ab2,#9b5de5,#ff4d6d)"></span>RGB</label>
+            </div>
+            <label class="ex"><input type="checkbox" name="ex" value="heat"><span class="ex__b"><b>Isı pompası</b><small>Sezonu ~2 ay uzatır. Sivas için önerilir.</small></span><i class="ex__p" data-price="heat"></i></label>
+            <label class="ex"><input type="checkbox" name="ex" value="cover"><span class="ex__b"><b>Otomatik havuz örtüsü</b><small>Isı kaybını ve buharlaşmayı azaltır, güvenlik sağlar.</small></span><i class="ex__p" data-price="cover"></i></label>
+            <label class="ex"><input type="checkbox" name="ex" value="winter" checked><span class="ex__b"><b>Kış koruma örtüsü</b><small>Don ve kirlenmeye karşı kış dönemi koruması.</small></span><i class="ex__p" data-price="winter"></i></label>
+            <label class="ex"><input type="checkbox" name="ex" value="salt"><span class="ex__b"><b>Tuz klor jeneratörü</b><small>Klor kokusu olmadan, cilt dostu dezenfeksiyon.</small></span><i class="ex__p" data-price="salt"></i></label>
+            <label class="ex"><input type="checkbox" name="ex" value="auto"><span class="ex__b"><b>Akıllı otomasyon</b><small>pH / klor dozajlama, telefondan kontrol.</small></span><i class="ex__p" data-price="auto"></i></label>
+            <label class="ex"><input type="checkbox" name="ex" value="jet"><span class="ex__b"><b>Karşı akıntı sistemi</b><small>Küçük havuzda sınırsız yüzme antrenmanı.</small></span><i class="ex__p" data-price="jet"></i></label>
+            <label class="ex"><input type="checkbox" name="ex" value="fall"><span class="ex__b"><b>Su perdesi / şelale</b><small>Paslanmaz bıçak şelale, dekoratif ses ve görünüm.</small></span><i class="ex__p" data-price="fall"></i></label>
+            <label class="ex"><input type="checkbox" name="ex" value="robot"><span class="ex__b"><b>Robot havuz temizleyici</b><small>Taban ve duvarları otomatik temizler.</small></span><i class="ex__p" data-price="robot"></i></label>
+            <label class="ex"><input type="checkbox" name="ex" value="care"><span class="ex__b"><b>1 yıllık bakım paketi</b><small>Haftalık su analizi, kimyasal ve servis.</small></span><i class="ex__p" data-price="care"></i></label>
+          </div>
+        </fieldset>
+
+        <!-- ADIM 5 -->
+        <fieldset class="pane" data-pane="4">
+          <legend class="pane__t">Tahmini maliyet ve teklif</legend>
+          <div class="summary" id="summary"></div>
+          <div class="breakdown"><table id="breakdown" aria-label="Maliyet kalemleri"></table></div>
+          <p class="fine">Fiyatlar 2026 piyasa ortalamalarına göre <b>KDV hariç</b> tahmini aralıktır. Zemin etüdü, ulaşım, şantiye koşulları ve malzeme markasına göre değişebilir. Kesin fiyat ücretsiz keşif sonrası yazılı teklif ile verilir.</p>
+          <div class="lead">
+            <h3 class="lead__t">Tasarımımı gönder, kesin teklif al</h3>
+            <div class="field field--2">
+              <div><label class="field__l" for="lName">Ad Soyad</label><input class="in" id="lName" name="lName" autocomplete="name" required placeholder="Adınız Soyadınız"></div>
+              <div><label class="field__l" for="lPhone">Telefon</label><input class="in" id="lPhone" name="lPhone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="05xx xxx xx xx"></div>
+            </div>
+            <div class="field field--2">
+              <div><label class="field__l" for="lCity">İl / İlçe</label><input class="in" id="lCity" name="lCity" placeholder="Sivas / Merkez"></div>
+              <div><label class="field__l" for="lWhen">Ne zaman yapılsın?</label>
+                <select class="in" id="lWhen" name="lWhen">
+                  <option>Önümüzdeki 3 ay içinde</option>
+                  <option>Bu sezon (yaz öncesi)</option>
+                  <option>6–12 ay içinde</option>
+                  <option>Sadece fiyat araştırıyorum</option>
+                </select></div>
+            </div>
+            <div class="field">
+              <span class="field__l">Proje tipi</span>
+              <div class="chips chips--radio" role="radiogroup">
+                <label><input type="radio" name="lType" value="Villa / müstakil ev" checked><span>Villa / ev</span></label>
+                <label><input type="radio" name="lType" value="Site / rezidans"><span>Site</span></label>
+                <label><input type="radio" name="lType" value="Otel / termal"><span>Otel</span></label>
+                <label><input type="radio" name="lType" value="Okul / kamu"><span>Okul / kamu</span></label>
+                <label><input type="radio" name="lType" value="Spor tesisi"><span>Spor tesisi</span></label>
+              </div>
+            </div>
+            <div class="field"><label class="field__l" for="lNote">Notunuz <small>(isteğe bağlı)</small></label><textarea class="in" id="lNote" name="lNote" rows="2" placeholder="Arsa eğimi, mevcut zemin, özel istekler…"></textarea></div>
+            <label class="kvkk"><input type="checkbox" id="lKvkk" required> <span>Bilgilerimin teklif hazırlanması amacıyla işlenmesini kabul ediyorum (<a href="#kvkk">KVKK aydınlatma metni</a>).</span></label>
+            <div class="lead__actions">
+              <button type="submit" class="btn btn--wa btn--lg" data-send="wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.4-.7a11.6 11.6 0 0 1-4.6-4.1c-.4-.6-1-1.7-1-3.2a3.4 3.4 0 0 1 1.1-2.6 1.2 1.2 0 0 1 .8-.4h.6c.2 0 .5 0 .7.6l1 2.4a.7.7 0 0 1 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7a8.4 8.4 0 0 0 1.6 2 7.6 7.6 0 0 0 2.3 1.4c.3.1.5.1.7-.1l1-1.2c.2-.3.5-.3.8-.2l2.3 1.1c.3.2.6.2.6.4a2.6 2.6 0 0 1-.2 1.3z"/></svg>WhatsApp ile gönder</button>
+              <button type="submit" class="btn btn--ghost btn--lg" data-send="mail">E-posta ile gönder</button>
+              <button type="button" class="btn btn--link" id="shareBtn">Tasarım bağlantısını kopyala</button>
+            </div>
+            <p class="form-msg" id="formMsg" role="status"></p>
+          </div>
+        </fieldset>
+
+        <div class="pane-nav">
+          <button type="button" class="btn btn--ghost" id="prevStep" disabled>← Geri</button>
+          <button type="button" class="btn btn--dark" id="nextStep">Devam →</button>
+        </div>
+      </form>
+
+      <!-- Canlı fiyat çubuğu -->
+      <div class="pricebar" id="pricebar">
+        <div>
+          <span class="pricebar__l">Tahmini maliyet <small>(KDV hariç)</small></span>
+          <b class="pricebar__v" id="priceRange">—</b>
+          <span class="pricebar__code" id="designCode"></span>
+        </div>
+        <button type="button" class="btn btn--accent" id="goQuote">Teklif Al</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KİMLER İÇİN ============ -->
+<section class="segs" aria-labelledby="segs-t">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="dot"></span>Kimler için?</p>
+      <h2 id="segs-t" class="h2">Villadan olimpik tesise, <em>her ölçekte</em> havuz.</h2>
+    </div>
+    <div class="segs__grid">
+      <article class="seg-card">
+        <img src="https://bmkhavuz.com/wp-content/uploads/2025/01/5-3-1536x1536.jpg" alt="Villa bahçesinde yüzme havuzu" loading="lazy">
+        <div class="seg-card__b"><h3>Villa ve müstakil ev</h3><p>8×4 skimmerli klasikten taşmalı ayna havuza; bahçenize, eğiminize ve bütçenize göre anahtar teslim.</p></div>
+      </article>
+      <article class="seg-card">
+        <img src="https://bmkhavuz.com/wp-content/uploads/2025/01/6-1536x1536.jpg" alt="Site havuzu ve pergole alanı" loading="lazy">
+        <div class="seg-card__b"><h3>Site ve rezidans</h3><p>Çoklu blok projelerde seri üretim disiplini: Double Comfort’ta 16, Elitra’da 5 havuz teslim ettik.</p></div>
+      </article>
+      <article class="seg-card">
+        <img src="https://bmkhavuz.com/wp-content/uploads/2025/01/1-4-1536x1536.jpg" alt="Kapalı yarı olimpik yüzme havuzu" loading="lazy">
+        <div class="seg-card__b"><h3>Kamu, okul ve spor</h3><p>GSB “Yüzme Bilmeyen Kalmasın” kapsamında 25 ilde 24 havuz. Yarı olimpik, eğitim ve okul havuzları.</p></div>
+      </article>
+      <article class="seg-card">
+        <img src="https://bmkhavuz.com/wp-content/uploads/2025/01/IMG_7056-1536x1536.jpg" alt="Otel kapalı havuz ve spa alanı" loading="lazy">
+        <div class="seg-card__b"><h3>Otel, termal ve spa</h3><p>Kapalı havuz, sauna, hamam ve spa alanlarını tek elden; nem alma ve ısıtmayla birlikte.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HİZMETLER ============ -->
+<section class="svc" id="hizmetler" aria-labelledby="svc-t">
+  <div class="wrap">
+    <div class="sec-head sec-head--split">
+      <div>
+        <p class="eyebrow eyebrow--light"><span class="dot"></span>Hizmetlerimiz</p>
+        <h2 id="svc-t" class="h2 h2--light">Suyla <em>altı farklı</em> yoldan çalışıyoruz.</h2>
+      </div>
+      <p class="sec-lead sec-lead--light">Projelendirmeden kazıya, mekanik tesisattan kaplamaya ve satış sonrası bakıma kadar tüm süreci kendi ekibimizle yürütüyoruz.</p>
+    </div>
+    <div class="flow" id="flow" aria-roledescription="karusel" aria-label="Hizmetlerimiz">
+      <div class="flow__stage">
+        <article class="fcard"><img src="https://bmkhavuz.com/wp-content/uploads/2025/01/1-7-1536x1536.jpg" alt="Villa yüzme havuzu" loading="lazy"><div class="fcard__b"><span class="fcard__n">01 / Yüzme havuzu</span><h3>Villa, site ve otel havuzları</h3><p>Betonarme ve prefabrik; skimmerli ve taşmalı; açık ve kapalı.</p><a href="#tasarla">Havuzunu tasarla →</a></div></article>
+        <article class="fcard"><img src="https://bmkhavuz.com/wp-content/uploads/2025/01/3-1-1536x1536.jpg" alt="Kapalı yarı olimpik havuz" loading="lazy"><div class="fcard__b"><span class="fcard__n">02 / Spor havuzu</span><h3>Yarı olimpik ve okul havuzları</h3><p>GSB standartlarında kulvarlı, kapalı ve ısıtmalı eğitim havuzları.</p><a href="#iletisim">Proje görüşmesi →</a></div></article>
+        <article class="fcard"><img src="https://bmkhavuz.com/wp-content/uploads/2025/02/1-1536x1536.jpg" alt="BMK Havuz sauna projesi" loading="lazy"><div class="fcard__b"><span class="fcard__n">03 / Sauna</span><h3>Fin çamı sauna</h3><p>Fin çamı duvar, Ayous ağacı oturma; ev ve tesis için özel ölçü.</p><a href="#iletisim">Teklif al →</a></div></article>
+        <article class="fcard"><img src="https://bmkhavuz.com/wp-content/uploads/2025/02/Basliksiz-1-1536x1536.jpg" alt="BMK Havuz hamam projesi" loading="lazy"><div class="fcard__b"><span class="fcard__n">04 / Hamam & spa</span><h3>Mermer Türk hamamı</h3><p>Geleneksel mimari, modern teknik altyapı; göbek taşı ve kurnalar.</p><a href="#iletisim">Teklif al →</a></div></article>
+        <article class="fcard"><img src="https://bmkhavuz.com/wp-content/uploads/2025/01/4-3-1536x1536.jpg" alt="Fıskiyeli süs havuzu" loading="lazy"><div class="fcard__b"><span class="fcard__n">05 / Süs havuzu</span><h3>Süs havuzu, gölet, şelale</h3><p>Fıskiyeli havuzlar, biyolojik göletler ve su perdeleri.</p><a href="#iletisim">Teklif al →</a></div></article>
+        <article class="fcard"><img src="https://bmkhavuz.com/wp-content/uploads/2025/01/3-3-1536x1536.jpg" alt="Bakımı yapılmış havuz" loading="lazy"><div class="fcard__b"><span class="fcard__n">06 / Bakım</span><h3>Bakım ve renovasyon</h3><p>Sezon açılış-kapanış, su analizi, yeni kaplama ve sistem yenileme.</p><a href="#iletisim">Servis talep et →</a></div></article>
+      </div>
+      <div class="flow__nav">
+        <button type="button" class="flow__btn" data-dir="-1" aria-label="Önceki hizmet">←</button>
+        <div class="flow__dots" role="tablist"></div>
+        <button type="button" class="flow__btn" data-dir="1" aria-label="Sonraki hizmet">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ İKLİM / FARK ============ -->
+<section class="climate" aria-labelledby="cl-t">
+  <div class="wrap climate__in">
+    <div class="climate__media">
+      <img src="https://bmkhavuz.com/wp-content/uploads/2025/01/7-1-1536x1536.jpg" alt="LED aydınlatmalı villa havuzu, gece" loading="lazy">
+      <div class="climate__badge"><b>−20°C</b><span>kışlara göre<br>tasarlanmış</span></div>
+    </div>
+    <div class="climate__txt">
+      <p class="eyebrow"><span class="dot"></span>İç Anadolu uzmanlığı</p>
+      <h2 id="cl-t" class="h2">Sert kışa dayanan, <em>uzun sezon</em> yüzdüren havuzlar.</h2>
+      <p>Sivas’ta havuz yapmak, Ege’de yapmaya benzemez. Don-çözülme döngüsü, kısa yaz ve serin geceler için malzemeyi ve sistemi baştan buna göre seçiyoruz.</p>
+      <ul class="checks">
+        <li><b>Dona dayanıklı kaplama.</b> Su emmesi düşük havuz porseleni, esnek derz ve yapıştırıcılar.</li>
+        <li><b>Kış güvenliği.</b> Tesisat drenajı, kış örtüsü ve sezon kapanış servisi.</li>
+        <li><b>Daha uzun sezon.</b> Isı pompası ve örtüyle Mayıs’tan Ekim’e konforlu su.</li>
+        <li><b>Kapalı havuz bilgisi.</b> Nem alma, ısı geri kazanımı ve yoğuşma kontrolü.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJELER ============ -->
+<section class="proj" id="projeler" aria-labelledby="proj-t">
+  <div class="wrap">
+    <div class="sec-head sec-head--split">
+      <div>
+        <p class="eyebrow"><span class="dot"></span>Referanslar · 2019 – 2025</p>
+        <h2 id="proj-t" class="h2">Sivas’tan <em>25 ile</em> uzanan işler.</h2>
+      </div>
+      <p class="sec-lead ref-lead">Villa havuzlarından kamu tesislerine, site projelerinden sauna ve hamama kadar teslim ettiğimiz her işin konumu, yılı ve malzemesi burada.</p>
+    </div>
+
+    <!-- Rakamlar -->
+    <div class="ref-stats" id="refStats"></div>
+
+    <!-- Öne çıkan projeler -->
+    <div class="ref-feat" id="refFeat"></div>
+
+    <!-- Harita + yıllar -->
+    <div class="ref-geo">
+      <div class="ref-map">
+        <div class="ref-map__head">
+          <h3>Çalıştığımız şehirler</h3>
+          <p>Noktaya dokunun, o ildeki projeler listelensin.</p>
+        </div>
+        <svg id="refMap" viewBox="0 0 1000 460" role="img" aria-label="BMK Havuz proje konumları haritası"></svg>
+        <p class="ref-map__note">+ GSB “Yüzme Bilmeyen Kalmasın” programıyla 25 ilde 24 havuz (2022)</p>
+      </div>
+      <div class="ref-side">
+        <div class="ref-cities" id="refCities"></div>
+        <div class="ref-years">
+          <h3>Yıllara göre</h3>
+          <div id="refYears"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Arşiv -->
+    <div class="ref-arch" id="arsiv">
+      <div class="ref-bar">
+        <div class="filters" role="group" aria-label="Proje türü" id="refTypes"></div>
+        <div class="ref-sel">
+          <label><span class="sr">İl</span><select id="refCity"><option value="">Tüm iller</option></select></label>
+          <label><span class="sr">Yıl</span><select id="refYear"><option value="">Tüm yıllar</option></select></label>
+        </div>
+      </div>
+      <p class="ref-count" id="refCount" aria-live="polite"></p>
+      <div class="ref-grid" id="refGrid"></div>
+      <div class="proj__more"><button class="btn btn--ghost" id="refMore" type="button">Daha fazla proje göster</button></div>
+    </div>
+
+    <!-- Malzemeler -->
+    <div class="ref-brands">
+      <p>Projelerimizde kullandığımız malzemeler</p>
+      <ul>
+        <li><b>Serapool Porselen</b><span>Oceano · Marin · Verde Guatemala</span></li>
+        <li><b>Cam mozaik</b><span>Kapalı ve spa havuzları</span></li>
+        <li><b>Liner</b><span>Betonarme ve prefabrik</span></li>
+        <li><b>Traverten · Mermer · Granit</b><span>Kenar taşı ve deck</span></li>
+        <li><b>Fin çamı · Ayous</b><span>Sauna kaplama ve oturma</span></li>
+      </ul>
+    </div>
+
+    <div class="ref-cta">
+      <div>
+        <h3>Sıradaki proje <em>sizinki</em> olsun.</h3>
+        <p>Havuzunuzu tasarlayın, fiyatını anında görün; keşfe biz gelelim.</p>
+      </div>
+      <div class="ref-cta__b">
+        <a class="btn btn--accent" href="#tasarla">Havuzumu tasarla</a>
+        <a class="btn btn--ghost" href="https://www.instagram.com/bmkhavuz/" target="_blank" rel="noopener">@bmkhavuz</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SÜREÇ ============ -->
+<section class="proc" id="surec" aria-labelledby="proc-t">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="dot"></span>Nasıl çalışıyoruz?</p>
+      <h2 id="proc-t" class="h2">Tasarımdan ilk yüzüşe <em>6 adım.</em></h2>
+    </div>
+    <ol class="proc__list">
+      <li><span>01</span><h3>Online tasarım</h3><p>Yukarıdaki tasarlayıcıyla havuzunuzu oluşturup tahmini bütçenizi görün.</p></li>
+      <li><span>02</span><h3>Ücretsiz keşif</h3><p>Arazinizi ölçer, zemin, eğim, su ve elektrik bağlantılarını inceleriz.</p></li>
+      <li><span>03</span><h3>Proje ve kesin teklif</h3><p>Statik ve mekanik proje, kalem kalem yazılı teklif ve takvim.</p></li>
+      <li><span>04</span><h3>İnşaat</h3><p>Kazı, betonarme, yalıtım, tesisat ve kaplama — haftalık fotoğraflı rapor.</p></li>
+      <li><span>05</span><h3>Teslim ve eğitim</h3><p>Su testi, devreye alma ve sistemin kullanımı için yerinde eğitim.</p></li>
+      <li><span>06</span><h3>Bakım ve servis</h3><p>Sezon açılış-kapanış, periyodik bakım ve hızlı arıza desteği.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ MALZEME ============ -->
+<section class="mat" aria-labelledby="mat-t">
+  <div class="wrap">
+    <div class="sec-head sec-head--split">
+      <div>
+        <p class="eyebrow"><span class="dot"></span>Kaplama rehberi</p>
+        <h2 id="mat-t" class="h2">Hangi kaplama <em>size uygun?</em></h2>
+      </div>
+      <p class="sec-lead">İç kaplama, havuzun hem görüntüsünü hem ömrünü belirler. Kısa bir karşılaştırma:</p>
+    </div>
+    <div class="mat__table" role="table" aria-label="Kaplama karşılaştırması">
+      <div class="mt-row mt-head" role="row"><span role="columnheader">Kaplama</span><span role="columnheader">Görünüm</span><span role="columnheader">Ömür</span><span role="columnheader">Bütçe</span><span role="columnheader">Ne zaman?</span></div>
+      <div class="mt-row" role="row"><span role="cell"><i class="mt-sw" style="--c:#4FB6E0"></i><b>Liner</b></span><span role="cell">Düz / desenli PVC</span><span role="cell">10–15 yıl</span><span role="cell"><em class="lvl" style="--l:1"></em></span><span role="cell">Prefabrik havuz, hızlı ve ekonomik çözüm</span></div>
+      <div class="mt-row" role="row"><span role="cell"><i class="mt-sw" style="--c:#7FD0EA"></i><b>Porselen 12×25</b></span><span role="cell">Klasik havuz görünümü</span><span role="cell">25+ yıl</span><span role="cell"><em class="lvl" style="--l:2"></em></span><span role="cell">Villa ve site havuzlarında en çok tercih edilen</span></div>
+      <div class="mt-row" role="row"><span role="cell"><i class="mt-sw" style="--c:#C9D3D8"></i><b>Porselen 33×66</b></span><span role="cell">Modern, az derzli</span><span role="cell">25+ yıl</span><span role="cell"><em class="lvl" style="--l:3"></em></span><span role="cell">Taşmalı, minimalist ve mimari projeler</span></div>
+      <div class="mt-row" role="row"><span role="cell"><i class="mt-sw" style="--c:#1BA3B9"></i><b>Cam mozaik</b></span><span role="cell">Işıltılı, renk geçişli</span><span role="cell">25+ yıl</span><span role="cell"><em class="lvl" style="--l:4"></em></span><span role="cell">Serbest form, premium ve otel havuzları</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SSS ============ -->
+<section class="faq" id="sss" aria-labelledby="faq-t">
+  <div class="wrap faq__in">
+    <div>
+      <p class="eyebrow"><span class="dot"></span>Sıkça sorulanlar</p>
+      <h2 id="faq-t" class="h2">Aklınızdaki <em>sorular.</em></h2>
+      <p class="sec-lead">Cevabını bulamadığınız her şey için bize yazın; aynı gün dönüş yapıyoruz.</p>
+      <a class="btn btn--wa" href="https://wa.me/905076855835" target="_blank" rel="noopener">WhatsApp’tan sor</a>
+    </div>
+    <div class="faq__list">
+      <details open><summary>8×4 metre bir villa havuzu ne kadar tutar?</summary><p>Skimmerli, porselen kaplamalı, traverten çevreli betonarme bir 8×4 havuz için tahmini aralığı yukarıdaki tasarlayıcıda anında görebilirsiniz. Kesin fiyat; zemin, kazı koşulları, ekipman markası ve çevre düzenlemesine göre keşif sonrası netleşir.</p></details>
+      <details><summary>Havuz yapımı ne kadar sürer?</summary><p>Standart bir villa havuzu hava koşullarına bağlı olarak genellikle 5–8 haftada, prefabrik panel havuzlar 2–4 haftada teslim edilir. Tasarlayıcı, seçimlerinize göre tahmini süreyi gösterir.</p></details>
+      <details><summary>Sivas’ın soğuk ikliminde havuz kışın zarar görür mü?</summary><p>Doğru yapıldığında hayır. Dona dayanıklı kaplama, esnek derz, tesisat drenajı ve kış örtüsüyle havuzunuz kışı güvenle geçirir. Sezon kapanışı bakım paketimize dahildir.</p></details>
+      <details><summary>Skimmerli mi, taşmalı havuz mu?</summary><p>Skimmerli sistem daha ekonomik ve bakımı kolaydır. Taşmalı (ızgaralı) sistemde su, kenarla aynı seviyededir; daha prestijli bir görünüm ve daha iyi yüzey temizliği sağlar, ancak denge tankı nedeniyle maliyeti daha yüksektir.</p></details>
+      <details><summary>Betonarme mi, prefabrik mi?</summary><p>Betonarme havuz ömürlüktür; her form, ölçü ve kaplamaya izin verir. Prefabrik panel havuz daha hızlı ve ekonomiktir, liner kaplama ile uygulanır. Arazi ve kullanım amacınıza göre birlikte karar veriyoruz.</p></details>
+      <details><summary>Türkiye’nin diğer illerinde de çalışıyor musunuz?</summary><p>Evet. Sivas merkezli olmakla birlikte Van, Ağrı, Mardin, Nevşehir, Kahramanmaraş, Konya, Yozgat ve GSB projesi kapsamında 25 ilde uygulama yaptık.</p></details>
+      <details><summary>Ödeme nasıl yapılıyor?</summary><p>Ödemeler genellikle iş ilerlemesine bağlı hak ediş usulüyle planlanır. Detaylar sözleşmede, iş takvimiyle birlikte netleştirilir.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ İLETİŞİM ============ -->
+<section class="contact" id="iletisim" aria-labelledby="ct-t">
+  <div class="wrap contact__in">
+    <div class="contact__txt">
+      <p class="eyebrow eyebrow--light"><span class="dot"></span>İletişim</p>
+      <h2 id="ct-t" class="h2 h2--light">Havuzunuzu <em>konuşalım.</em></h2>
+      <ul class="contact__list">
+        <li><span>Telefon</span><a href="tel:+903462262656">0346 226 26 56</a></li>
+        <li><span>WhatsApp</span><a href="https://wa.me/905076855835" target="_blank" rel="noopener">0507 685 58 35</a></li>
+        <li><span>E-posta</span><a href="mailto:info@bmkhavuz.com">info@bmkhavuz.com</a></li>
+        <li><span>Merkez</span><address>Gültepe Mah. Metanet Sok. Toptancılar Sitesi No:1, 58080 Merkez / Sivas</address></li>
+        <li><span>Depo</span><address>Ahmet Turan Gazi OSB 18. Sok. No:34, Merkez / Sivas</address></li>
+        <li><span>Instagram</span><a href="https://www.instagram.com/bmkhavuz/" target="_blank" rel="noopener">@bmkhavuz</a></li>
+      </ul>
+      <div class="contact__cta">
+        <a class="btn btn--accent btn--lg" href="#tasarla">Havuzumu Tasarla</a>
+        <a class="btn btn--glass btn--lg" href="https://www.google.com/maps/search/?api=1&query=BMK+Havuz+Sivas" target="_blank" rel="noopener">Yol tarifi al</a>
+      </div>
+    </div>
+    <div class="contact__map">
+      <iframe title="BMK Havuz konumu, Sivas" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Toptanc%C4%B1lar+Sitesi+G%C3%BCltepe+Sivas&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a href="#top" class="brand brand--light"><img class="brand__logo" src="assets/brand/logo-480.webp" alt="BMK Havuz" width="480" height="237"></a>
+      <p class="foot__tag">Hayallerinize dokunuyoruz. Havuz · Sauna · Spa · Hamam</p>
+    </div>
+    <nav class="foot__nav" aria-label="Alt menü">
+      <a href="#tasarla">Havuz Tasarla</a><a href="#hizmetler">Hizmetler</a><a href="#projeler">Referanslar</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a>
+    </nav>
+    <p class="foot__legal" id="kvkk">© <span id="yr">2026</span> BMK Havuz. Tüm hakları saklıdır. · Tasarlayıcıdaki fiyatlar bilgilendirme amaçlı tahmini değerlerdir; teklif niteliği taşımaz. · KVKK: Formla paylaşılan bilgiler yalnızca teklif hazırlamak ve sizinle iletişim kurmak için kullanılır.</p>
+  </div>
+</footer>
+
+<!-- Mobil sabit eylem çubuğu -->
+<div class="mbar" aria-label="Hızlı iletişim">
+  <a href="tel:+903462262656">Ara</a>
+  <a href="https://wa.me/905076855835" target="_blank" rel="noopener" class="mbar__wa">WhatsApp</a>
+  <a href="#tasarla" class="mbar__cta">Fiyat Al</a>
+</div>
+<a class="fab-wa" href="https://wa.me/905076855835?text=Merhaba%20BMK%20Havuz" target="_blank" rel="noopener" aria-label="WhatsApp ile yazın"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.4-.7a11.6 11.6 0 0 1-4.6-4.1c-.4-.6-1-1.7-1-3.2a3.4 3.4 0 0 1 1.1-2.6 1.2 1.2 0 0 1 .8-.4h.6c.2 0 .5 0 .7.6l1 2.4a.7.7 0 0 1 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7a8.4 8.4 0 0 0 1.6 2 7.6 7.6 0 0 0 2.3 1.4c.3.1.5.1.7-.1l1-1.2c.2-.3.5-.3.8-.2l2.3 1.1c.3.2.6.2.6.4a2.6 2.6 0 0 1-.2 1.3z"/></svg></a>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Havuz yapımı ne kadar sürer?","acceptedAnswer":{"@type":"Answer","text":"Standart bir villa havuzu genellikle 5–8 haftada, prefabrik panel havuzlar 2–4 haftada teslim edilir."}},
+{"@type":"Question","name":"Sivas’ın soğuk ikliminde havuz kışın zarar görür mü?","acceptedAnswer":{"@type":"Answer","text":"Dona dayanıklı kaplama, esnek derz, tesisat drenajı ve kış örtüsüyle havuz kışı güvenle geçirir."}},
+{"@type":"Question","name":"Skimmerli mi, taşmalı havuz mu?","acceptedAnswer":{"@type":"Answer","text":"Skimmerli sistem daha ekonomiktir. Taşmalı sistemde su kenarla aynı seviyededir, daha prestijlidir ancak denge tankı nedeniyle maliyeti yüksektir."}},
+{"@type":"Question","name":"Betonarme mi, prefabrik mi?","acceptedAnswer":{"@type":"Answer","text":"Betonarme havuz ömürlüktür ve her forma izin verir. Prefabrik panel havuz daha hızlı ve ekonomiktir, liner ile uygulanır."}}
+]}
+</script>
+<script src="js/main.js?v=8" defer></script>
+<script src="js/references.js?v=3" defer></script>
+<script type="module" src="js/story.js?v=3"></script>
+<script type="module" src="js/configurator.js?v=18"></script>
+</body>
+</html>
