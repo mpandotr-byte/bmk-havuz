@@ -55,7 +55,7 @@
     var hvStart = function () {
       if (hv.src) return;
       var small = window.innerWidth < 900, base = 'assets/hero/pool-loop' + (small ? '-960' : '-1920');
-      hv.src = base + (hv.canPlayType('video/webm; codecs=vp9') ? '.webm' : '.mp4');
+      hv.src = base + (hv.canPlayType('video/webm; codecs=vp9') ? '.webm' : '.mp4') + '?v=2';
       hv.addEventListener('playing', function () { hv.classList.add('is-on'); }, { once: true });
       var pr = hv.play(); if (pr && pr.catch) pr.catch(function () {});
     };
