@@ -1,0 +1,507 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "BMK Havuz — Havuz Fiyat Hesaplama API",
+    "version": "1.1.0",
+    "description": "Türkiye’nin 81 ilinde yüzme havuzu yapım maliyetini (il verilirse ilin iklimine göre önerilen ekipmanla) BMK Havuz’un 2026 birim fiyatlarıyla hesaplar (TRY, KDV hariç, tahmini). Kimlik doğrulama gerekmez. Sonuçtaki tasarim_linki kullanıcının 3D tasarımı açtığı bağlantıdır. Kesin fiyat ücretsiz keşif sonrası verilir.",
+    "contact": {
+      "name": "BMK Havuz",
+      "email": "info@bmkhavuz.com",
+      "url": "https://bmkhavuz.com/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://bmkhavuz.com"
+    }
+  ],
+  "paths": {
+    "/api/havuz-fiyat": {
+      "get": {
+        "operationId": "havuzFiyatHesapla",
+        "summary": "Havuz fiyatı hesapla",
+        "description": "Ölçü ve seçimlere göre KDV hariç tahmini fiyat aralığı, kalemler, su hacmi ve yapım süresi döner. Belirtilmeyen alanlar varsayılanı kullanır (8×4 m, skimmerli, betonarme, porselen 12×25, traverten, LED + kış örtüsü).",
+        "parameters": [
+          {
+            "name": "uzunluk",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "minimum": 3,
+              "maximum": 25
+            },
+            "description": "Havuz uzunluğu (m)"
+          },
+          {
+            "name": "genislik",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "minimum": 2,
+              "maximum": 12.5
+            },
+            "description": "Havuz genişliği (m)"
+          },
+          {
+            "name": "olcu",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "8x4"
+            },
+            "description": "Uzunluk×genişlik tek alanda"
+          },
+          {
+            "name": "ilce",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "alanya"
+            },
+            "description": "İlçe (il ile birlikte; 973 ilçe). il_bilgisi.ilce içinde ilçenin rakımı ve tahmini açık havuz sezonu döner."
+          },
+          {
+            "name": "il",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "adana",
+                "adiyaman",
+                "afyonkarahisar",
+                "agri",
+                "amasya",
+                "ankara",
+                "antalya",
+                "artvin",
+                "aydin",
+                "balikesir",
+                "bilecik",
+                "bingol",
+                "bitlis",
+                "bolu",
+                "burdur",
+                "bursa",
+                "canakkale",
+                "cankiri",
+                "corum",
+                "denizli",
+                "diyarbakir",
+                "edirne",
+                "elazig",
+                "erzincan",
+                "erzurum",
+                "eskisehir",
+                "gaziantep",
+                "giresun",
+                "gumushane",
+                "hakkari",
+                "hatay",
+                "isparta",
+                "mersin",
+                "istanbul",
+                "izmir",
+                "kars",
+                "kastamonu",
+                "kayseri",
+                "kirklareli",
+                "kirsehir",
+                "kocaeli",
+                "konya",
+                "kutahya",
+                "malatya",
+                "manisa",
+                "kahramanmaras",
+                "mardin",
+                "mugla",
+                "mus",
+                "nevsehir",
+                "nigde",
+                "ordu",
+                "rize",
+                "sakarya",
+                "samsun",
+                "siirt",
+                "sinop",
+                "sivas",
+                "tekirdag",
+                "tokat",
+                "trabzon",
+                "tunceli",
+                "sanliurfa",
+                "usak",
+                "van",
+                "yozgat",
+                "zonguldak",
+                "aksaray",
+                "bayburt",
+                "karaman",
+                "kirikkale",
+                "batman",
+                "sirnak",
+                "bartin",
+                "ardahan",
+                "igdir",
+                "yalova",
+                "karabuk",
+                "kilis",
+                "osmaniye",
+                "duzce"
+              ],
+              "example": "antalya"
+            },
+            "description": "Havuzun yapılacağı il (ad veya plaka da kabul edilir). Yanıta il_bilgisi (açık havuz sezonu, don günü, önerilen ekstralar) eklenir; ekstralar verilmezse ilin önerilen ekstraları kullanılır."
+          },
+          {
+            "name": "derinlik_min",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "minimum": 0.6,
+              "maximum": 2
+            },
+            "description": "Sığ uç derinliği (m)"
+          },
+          {
+            "name": "derinlik_max",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "minimum": 0.6,
+              "maximum": 2.5
+            },
+            "description": "Derin uç derinliği (m)"
+          },
+          {
+            "name": "form",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "rect",
+                "lshape",
+                "oval",
+                "free",
+                "dikdortgen",
+                "l_tipi",
+                "serbest",
+                "bobrek"
+              ]
+            },
+            "description": "Havuz formu"
+          },
+          {
+            "name": "sistem",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "skimmer",
+                "overflow",
+                "skimmerli",
+                "tasmali"
+              ]
+            },
+            "description": "Su sistemi"
+          },
+          {
+            "name": "yapi",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "concrete",
+                "prefab",
+                "betonarme",
+                "prefabrik"
+              ]
+            },
+            "description": "Yapı tipi"
+          },
+          {
+            "name": "konum",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "out",
+                "in",
+                "acik",
+                "kapali"
+              ]
+            },
+            "description": "Açık veya kapalı havuz"
+          },
+          {
+            "name": "kaplama",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "liner",
+                "p1225",
+                "p3366",
+                "mosaic",
+                "porselen",
+                "porselen_33x66",
+                "mozaik"
+              ]
+            },
+            "description": "İç kaplama"
+          },
+          {
+            "name": "tutamak",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "travertine",
+                "marble",
+                "granite",
+                "porcelain",
+                "deck",
+                "traverten",
+                "mermer",
+                "granit",
+                "porselen"
+              ]
+            },
+            "description": "Tutamak ve çevre kaplama"
+          },
+          {
+            "name": "cevre",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 4
+            },
+            "description": "Çevre kaplama genişliği (m)"
+          },
+          {
+            "name": "giris",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "ladder",
+                "wide",
+                "corner",
+                "merdiven",
+                "genis",
+                "kose"
+              ]
+            },
+            "description": "Giriş tipi"
+          },
+          {
+            "name": "ekstralar",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "led,isi_pompasi,ortu"
+            },
+            "description": "Virgülle ayrılmış: led, heat, cover, winter, salt, auto, jet, fall, robot, care (veya Türkçe: isi_pompasi, ortu, kis_ortusu, tuz, otomasyon, karsi_akinti, selale, robot_temizleyici, bakim); \"yok\" = hiçbiri"
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json",
+                "text"
+              ]
+            },
+            "description": "text: Markdown düz metin yanıt"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Hesap sonucu",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Teklif"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "operationId": "havuzFiyatHesaplaPost",
+        "summary": "Havuz fiyatı hesapla (JSON gövde)",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": true,
+                "example": {
+                  "uzunluk": 10,
+                  "genislik": 5,
+                  "sistem": "tasmali",
+                  "ekstralar": [
+                    "led",
+                    "heat"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Hesap sonucu",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Teklif"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/iller": {
+      "get": {
+        "operationId": "iller",
+        "summary": "81 il iklim özeti ve önerilen havuz ekipmanı",
+        "responses": {
+          "200": {
+            "description": "İl listesi",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/havuz-fiyat/secenekler": {
+      "get": {
+        "operationId": "havuzSecenekleri",
+        "summary": "Kullanılabilir seçenekler ve sınırlar",
+        "responses": {
+          "200": {
+            "description": "Seçenekler",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Teklif": {
+        "type": "object",
+        "properties": {
+          "tahmini_fiyat": {
+            "type": "object",
+            "properties": {
+              "alt": {
+                "type": "integer"
+              },
+              "ust": {
+                "type": "integer"
+              },
+              "metin": {
+                "type": "string"
+              }
+            }
+          },
+          "ozet": {
+            "type": "string"
+          },
+          "para_birimi": {
+            "type": "string"
+          },
+          "kdv": {
+            "type": "string"
+          },
+          "yapim_suresi_hafta": {
+            "type": "object",
+            "properties": {
+              "min": {
+                "type": "integer"
+              },
+              "max": {
+                "type": "integer"
+              }
+            }
+          },
+          "olculer": {
+            "type": "object"
+          },
+          "kalemler": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ad": {
+                  "type": "string"
+                },
+                "tutar": {
+                  "type": "integer"
+                }
+              }
+            }
+          },
+          "tasarim_linki": {
+            "type": "string",
+            "format": "uri"
+          },
+          "il_bilgisi": {
+            "type": "object",
+            "description": "il verildiyse: il, bölge, açık havuz sezonu, ısı pompasıyla sezon, don günü, önerilen ekstralar, il sayfası"
+          },
+          "teklif": {
+            "type": "object"
+          },
+          "uyarilar": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "yasal_not": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

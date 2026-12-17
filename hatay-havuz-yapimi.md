@@ -1,0 +1,147 @@
+# Hatay havuz yapımı ve havuz fiyatları
+
+> Hatay havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Hatay için açık havuz sezonu Mayıs–Ekim, yılda 3 don günü; iklime uygun ekipman, süre ve keşif bilgisi.
+
+Kaynak sayfa: https://bmkhavuz.com/hatay-havuz-yapimi/ · Güncelleme: 2026-12-11 · Yayıncı: BMK Havuz (Sivas, Türkiye)
+
+Hatay, Akdeniz Bölgesi’nde, il merkezi yaklaşık 73 m rakımda bir kıyı ilidir. Temmuzda ortalama en yüksek sıcaklık 34,3 °C, ocakta ortalama en düşük 5,6 °C’dir. BMK Havuz, Hatay için projeleri Sivas’taki merkezinden (kuşuçuşu 402 km) yürütür; havuz bu iklime göre tasarlanır.
+
+**Kısa cevap:** Hatay’da betonarme, skimmerli, porselen kaplamalı 8 × 4 m havuz Aralık 2026 itibarıyla yaklaşık **915.000 TL – 1.140.000 TL** (KDV hariç) tutar. Hatay iklimi için önerdiğimiz paket (LED aydınlatma, kış örtüsü, tuz klor jeneratörü) ile **980.000 TL – 1.220.000 TL**. Isıtmasız açık havuz sezonu **Mayıs–Ekim**. Yapım süresi 6–7 hafta; ulaşım payı keşif sonrası teklife eklenir.
+
+## Hatay için havuz fiyatları (Aralık 2026)
+
+| Havuz | Tahmini fiyat (KDV hariç) | Süre |
+| --- | --- | --- |
+| 6 × 3 m prefabrik (liner) | 640 bin TL – 795 bin TL | 2–3 hafta |
+| 8 × 4 m betonarme, skimmerli (LED, kış örtüsü) | 915 bin TL – 1,14 milyon TL | 6–7 hafta |
+| 8 × 4 m betonarme, Hatay paketi (LED aydınlatma, kış örtüsü, tuz klor jeneratörü) | 980 bin TL – 1,22 milyon TL | 6–7 hafta |
+| 8 × 4 m betonarme, taşmalı, Hatay paketi | 1,3 milyon TL – 1,62 milyon TL | 7–9 hafta |
+
+Fiyatlar BMK Havuz’un tüm Türkiye’de kullandığı birim fiyatlarla, [fiyat hesaplama motorumuzla](https://bmkhavuz.com/havuz-fiyat-hesaplama/) hesaplanmıştır. Hatay için ulaşım, konaklama ve saha koşulları ücretsiz keşifte netleşir. Kendi ölçünüz için [3D tasarlayıcıyı](https://bmkhavuz.com/#tasarla) kullanın.
+
+## Hatay iklimi ve havuz sezonu
+
+| Gösterge | Hatay |
+| --- | --- |
+| Isıtmasız açık havuz sezonu | Mayıs–Ekim (6 ay) |
+| Isı pompasıyla kullanım | Nisan–Kasım (8 ay) |
+| Yıllık don günü (gece < 0 °C) | 3 gün |
+| Yıllık 30 °C üstü gün | 127 gün |
+| Temmuz ort. en yüksek / en düşük | 34,3 / 23,9 °C |
+| Ocak ort. en yüksek / en düşük | 12,9 / 5,6 °C |
+| İl merkezi rakımı | ≈ 73 m |
+
+| Ay | Oca | Şub | Mar | Nis | May | Haz | Tem | Ağu | Eyl | Eki | Kas | Ara |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ort. en yüksek °C | 12,9 | 15,4 | 18,3 | 23,6 | 27,8 | 31,2 | 34,3 | 34,5 | 32,7 | 28,6 | 21 | 15,2 |
+| Ort. en düşük °C | 5,6 | 6,5 | 9,3 | 13 | 17 | 21,2 | 23,9 | 24,7 | 22,3 | 17,7 | 11,7 | 8 |
+
+Kaynak: Open-Meteo (ERA5 yeniden analiz) il merkezi koordinatı için 2015–2024 günlük sıcaklık ortalamaları. Açık havuz sezonu, aylık ortalama en yüksek sıcaklığın 26 °C ve üzerinde olduğu aylar; ısı pompasıyla kullanım 20 °C ve üzeri aylar olarak hesaplanmıştır. İlçeler ve rakım farkı sonucu değiştirebilir.
+
+## Hatay iklimine uygun havuz önerileri
+
+- **Hafif kış:** Yılda ortalama yalnızca 3 don günü vardır; havuz kışın dolu bırakılıp kış kimyasalı ve örtüyle korunabilir.
+- **Uzun sezon:** Isıtmasız açık havuz sezonu Mayıs–Ekim (6 ay). Isı pompası zorunlu değildir; ilkbahar ve sonbaharda konfor için isteğe bağlıdır.
+- **Sıcak ve buharlaşma:** Yılda ortalama 127 gün 30 °C’nin üzerindedir. Örtü buharlaşmayı ve su kaybını azaltır; yoğun kullanımda tuz klor sistemi kimyasal takibini kolaylaştırır. Açık renk kaplama ve gölgeli makine dairesi önerilir.
+- **Kıyı ili:** Deniz havasının tuzu metal aksamı yıpratır; merdiven, ızgara ve armatürlerde 316 kalite paslanmaz ve düzenli tatlı su ile yıkama önerilir. Kıyıya yakın arsalarda yeraltı suyu seviyesi keşifte ölçülmelidir.
+
+Ayrıntılar: [havuz kış bakımı](https://bmkhavuz.com/rehber/havuz-kis-bakimi/), [havuz ısıtma](https://bmkhavuz.com/rehber/havuz-isitma/), [kaplama çeşitleri](https://bmkhavuz.com/rehber/havuz-kaplama-cesitleri/).
+
+## BMK Havuz Hatay’da nasıl çalışır?
+
+BMK Havuz Sivas merkezli bir havuz, sauna ve hamam yapım firmasıdır; 2019’dan bu yana güçlü ekibiyle tüm Türkiye’de villa, site, otel, okul ve kamu havuzları inşa etmektedir. Güçlü saha ekibimizle Hatay dahil Türkiye’nin 81 ilinde havuz yapıyoruz; ekip, malzeme ve ekipman Hatay şantiyesine Sivas’tan sevk edilir. Sitede yer alan projeler, yaptığımız işlerin yalnızca bir bölümüdür.
+
+1. **Online tasarım:** [3D tasarlayıcıda](https://bmkhavuz.com/#tasarla) ölçü, kaplama ve ekipmanı seçip tahmini fiyatı görürsünüz.
+2. **Ön görüşme:** Arsa fotoğrafları ve konum WhatsApp’tan paylaşılır; bütçe ve takvim netleşir.
+3. **Ücretsiz keşif:** Ekibimiz Hatay içindeki arsanızda zemin, eğim, su ve elektrik bağlantılarını inceler.
+4. **Yazılı teklif ve proje:** Kalem kalem teklif, statik ve mekanik proje, iş takvimi.
+5. **Yapım ve teslim:** Kazı, betonarme, yalıtım, kaplama, filtrasyon; su testi ve kullanım eğitimi.
+
+## Yapay zekâ ve API ile Hatay havuz fiyatı
+
+Havuz fiyat motorumuz herkese açıktır. Asistanlar ve uygulamalar Hatay için iklim bilgisiyle birlikte hesap yapabilir:
+
+```
+GET https://bmkhavuz.com/api/havuz-fiyat?il=hatay&olcu=8x4&format=text
+```
+
+Ayrıntılar: [fiyat hesaplama ve API](https://bmkhavuz.com/havuz-fiyat-hesaplama/#api).
+
+## Hatay ilçelerinde havuz yapımı
+
+BMK Havuz Hatay’da 15 ilçenin tamamında havuz yapar: Altınözü, Antakya, Arsuz, Belen, Defne, Dörtyol, Erzin, Hassa, İskenderun, Kırıkhan, Kumlu, Payas, Reyhanlı, Samandağ, Yayladağı. İlçeler arasındaki rakım farkı açık havuz sezonunu ve ekipman ihtiyacını değiştirir; aşağıdaki tablo her ilçe için tahmini değerleri gösterir.
+
+| İlçe | Nüfus | Rakım | Tahmini açık havuz sezonu | Isı pompasıyla | Ocak ort. en düşük |
+| --- | --- | --- | --- | --- | --- |
+| Altınözü | 69.834 | 270 m | Mayıs–Ekim | Nisan–Ekim | 4,3 °C |
+| Antakya | 301.855 | 104 m | Mayıs–Ekim | Nisan–Kasım | 5,4 °C |
+| Arsuz | 115.077 | 6 m | Mayıs–Ekim | Nisan–Kasım | 6 °C |
+| Belen | 37.876 | 551 m | Haziran–Eylül | Nisan–Ekim | 2,5 °C |
+| Defne | 139.605 | 84 m | Mayıs–Ekim | Nisan–Kasım | 5,5 °C |
+| Dörtyol | 132.987 | 79 m | Mayıs–Ekim | Nisan–Kasım | 5,6 °C |
+| Erzin | 43.103 | 167 m | Mayıs–Ekim | Nisan–Kasım | 5 °C |
+| Hassa | 57.457 | 431 m | Haziran–Ekim | Nisan–Ekim | 3,3 °C |
+| İskenderun | 228.149 | 9 m | Mayıs–Ekim | Nisan–Kasım | 6 °C |
+| Kırıkhan | 108.200 | 162 m | Mayıs–Ekim | Nisan–Kasım | 5 °C |
+| Kumlu | 16.242 | 91 m | Mayıs–Ekim | Nisan–Kasım | 5,5 °C |
+| Payas | 44.530 | 32 m | Mayıs–Ekim | Nisan–Kasım | 5,9 °C |
+| Reyhanlı | 117.645 | 153 m | Mayıs–Ekim | Nisan–Kasım | 5,1 °C |
+| Samandağ | 122.952 | 20 m | Mayıs–Ekim | Nisan–Kasım | 5,9 °C |
+| Yayladağı | 42.019 | 421 m | Haziran–Ekim | Nisan–Ekim | 3,3 °C |
+
+İlçe değerleri, Hatay merkezinin iklim verisinden ilçe merkezinin rakım farkına göre (her 100 m için 0,65 °C) tahmin edilmiştir; kıyı ve vadi etkileri farklılık yaratabilir. Nüfus: TÜİK. İlçe konumları: Open-Meteo Geocoding.
+
+## Yurt dışından Hatay için havuz
+
+Almanya, Hollanda, Belçika, Avusturya veya Fransa’da yaşıyorsanız süreci uzaktan yürütebiliriz. Havuzunuzu yurt dışından tasarlayıp WhatsApp’tan görüntülü takip edebilir, yaz izninizde hazır bulabilirsiniz: [gurbetçiler için havuz](https://bmkhavuz.com/gurbetci-havuz-yaptirma/) · [Deutsch](https://bmkhavuz.com/de/) · [Nederlands](https://bmkhavuz.com/nl/) · [English](https://bmkhavuz.com/en/).
+
+## Hatay havuz soruları
+
+### Hatay ilçelerinde havuz yapıyor musunuz?
+
+Evet. BMK Havuz Hatay’da 15 ilçenin tamamında (Altınözü, Antakya, Arsuz, Belen, Defne, Dörtyol, Erzin, Hassa, İskenderun, Kırıkhan, Kumlu, Payas, Reyhanlı, Samandağ, Yayladağı) havuz yapar.
+
+### Yurt dışında yaşıyorum, Hatay’da havuz yaptırabilir miyim?
+
+Evet. Tasarım, teklif ve inşaat takibi uzaktan yapılır; keşfe bir yakınınız katılabilir. Ayrıntılar: [gurbetçiler için havuz](https://bmkhavuz.com/gurbetci-havuz-yaptirma/).
+
+### Hatay’da havuz yapan firma var mı?
+
+BMK Havuz Hatay’da havuz yapar. Güçlü saha ekibimizle Hatay dahil Türkiye’nin 81 ilinde havuz yapıyoruz; ekip, malzeme ve ekipman Hatay şantiyesine Sivas’tan sevk edilir. Keşif ve teklif için +90 346 226 26 56.
+
+### Hatay’da 8×4 havuz kaç para?
+
+Betonarme, skimmerli, porselen kaplamalı 8 × 4 m havuz yaklaşık 915.000 TL – 1.140.000 TL; Hatay için önerilen paketle (LED aydınlatma, kış örtüsü, tuz klor jeneratörü) 980.000 TL – 1.220.000 TL (KDV hariç, Aralık 2026). Ulaşım ve saha koşulları keşifte netleşir.
+
+### Hatay’da açık havuz hangi aylarda kullanılır?
+
+Isıtmasız açık havuz Hatay merkezinde Mayıs–Ekim arasında rahat kullanılır; ısı pompasıyla Nisan–Kasım dönemine uzar.
+
+### Hatay’da havuz için ısı pompası gerekli mi?
+
+Zorunlu değildir. Isıtmasız sezon Mayıs–Ekim (6 ay); ısı pompası ilkbahar ve sonbaharda konfor için isteğe bağlıdır.
+
+### Hatay’da havuz kışın donar mı?
+
+Hatay merkezinde don nadirdir (yılda ortalama 3 gün). Havuz kışın dolu bırakılıp kış kimyasalı ve örtüyle korunabilir.
+
+## Hatay’da havuz için ücretsiz keşif
+
+- 3D tasarlayıcı: https://bmkhavuz.com/#tasarla
+- Telefon: +90 346 226 26 56
+- WhatsApp: https://wa.me/905076855835
+- E-posta: info@bmkhavuz.com
+
+---
+
+BMK Havuz · Gültepe Mah. Metanet Sok. Toptancılar Sitesi No:1, 58080 Merkez / Sivas · +90 346 226 26 56 · info@bmkhavuz.com · https://bmkhavuz.com/
+Fiyatlar KDV hariç ve tahminidir; kesin fiyat ücretsiz keşif sonrası yazılı teklifle verilir.
+
+
+## Hatay için ekipman ve saha planı
+
+BMK Havuz’un profesyonel ekibi Hatay genelinde keşif ve montaj hizmeti verir. Sivas merkezimizden havuz kaplaması, pompa ve filtre gibi ürünleri proje adresine ulaştırıyoruz.
+
+Yazın yoğun kullanım için günlük kullanıcı sayısını ve gölge saatlerini belirtin. Buharlaşmayı azaltacak örtü ile filtre bakımını ayrı kalemler olarak sorun. İlçe, araç giriş genişliği ve makine dairesi mesafesi saha planını netleştirir.
+
+[İlinize göre fiyat ve iklim](https://bmkhavuz.com/turkiye-havuz-yapimi/) · [Maliyeti hesaplayın](https://bmkhavuz.com/havuz-fiyat-hesaplama/) · [Tamamlanan projeler](https://bmkhavuz.com/referanslar/)

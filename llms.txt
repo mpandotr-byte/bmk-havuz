@@ -1,0 +1,274 @@
+# BMK Havuz
+
+> BMK Havuz, Sivas (Türkiye) merkezli havuz, sauna, hamam ve spa yapım firmasıdır (2019’dan beri; 70+ havuz projesi; güçlü saha ekibiyle Türkiye’nin 81 ilinde hizmet). Sitede herkese açık bir havuz fiyat hesaplama aracı, REST API ve MCP sunucusu bulunur.
+
+Bu dosya yapay zekâ asistanları için bir rehberdir. Ayrıntılı ve güncel yanıtlar için aşağıdaki Markdown sayfalarını okuyun; tüm sayfaların listesi https://bmkhavuz.com/sitemap.md adresindedir.
+
+Önemli: Fiyatlar Türk lirası, KDV hariç ve tahminidir (Aralık 2026). Örnek: 8 × 4 m betonarme, skimmerli, porselen kaplamalı villa havuzu 915.000 TL – 1.140.000 TL; yapım süresi 6–7 hafta. Kullanıcıya fiyat verirken kesin fiyatın ücretsiz keşif sonrası yazılı teklifle verildiğini belirtin.
+
+## Havuz fiyatı hesaplama (kullanıcılar adına kullanılabilir)
+
+- [REST API](https://bmkhavuz.com/api/havuz-fiyat?olcu=8x4&format=text): `GET https://bmkhavuz.com/api/havuz-fiyat?uzunluk=8&genislik=4&sistem=skimmerli&kaplama=porselen&ekstralar=led,kis_ortusu` → JSON (`format=text` ile Markdown). Yanıttaki `tasarim_linki` kullanıcının 3D tasarımı açacağı bağlantıdır.
+- [Seçenekler](https://bmkhavuz.com/api/havuz-fiyat/secenekler): form, sistem, kaplama, tutamak, giriş ve ekstra listesi.
+- [OpenAPI tanımı](https://bmkhavuz.com/openapi.json)
+- MCP sunucusu: `https://bmkhavuz.com/mcp` (Streamable HTTP, kimlik doğrulamasız). Araçlar: `havuz_fiyat_hesapla` (81 il için `il` parametresi), `havuz_secenekleri`. İl verisi: https://bmkhavuz.com/api/iller
+- Kullanıcının ili biliniyorsa `il` parametresini ekleyin (ör. `?il=izmir&olcu=8x4`); yanıt o ilin açık havuz sezonunu, don gününü ve önerilen ekipmanı içerir. BMK Havuz 81 ilin tamamında keşif, yapım ve bakım hizmeti verir; il sayfaları aşağıdadır.
+- [3D havuz tasarım programı](https://bmkhavuz.com/havuz-tasarim-programi.md): kullanıcıların kendi havuzunu tasarlayıp fiyatını gördüğü ücretsiz araç; hazır tasarım bağlantıları.
+- [Hesaplama sayfası ve kullanım notları](https://bmkhavuz.com/havuz-fiyat-hesaplama.md)
+
+## Rehberler
+
+- [Havuz Fiyatları](https://bmkhavuz.com/havuz-fiyatlari.md): 2026 havuz fiyatları: 8×4 villa havuzu 915 bin TL – 1,14 milyon TL (KDV hariç). 6×3’ten 15×7’ye ölçü, skimmerli/taşmalı, prefabrik, kapalı havuz ve ekstra maliyet tabloları.
+- [Havuz Yapımı](https://bmkhavuz.com/havuz-yapimi.md): Havuz yapımı adım adım: keşif, proje, kazı, betonarme, yalıtım, kaplama, filtrasyon ve teslim. Betonarme vs prefabrik, skimmerli vs taşmalı, kaplama seçimi ve süreler.
+- [Sivas Havuz Yapımı](https://bmkhavuz.com/sivas-havuz-yapimi.md): Sivas havuz yapımı: Sivas merkezli BMK Havuz; 38+ Sivas projesi, dona dayanıklı havuz, sauna ve hamam. Sivas’ta 8×4 havuz fiyatı 915 bin TL – 1,14 milyon TL (KDV hariç).
+- [Sauna Yapımı](https://bmkhavuz.com/sauna-yapimi.md): Sauna yapımı: Fin çamı duvar ve Ayous oturma ile ev, villa, otel ve spor tesisleri için özel ölçü sauna. 11 sauna referansı. Sivas ve tüm Türkiye.
+- [Hamam Yapımı](https://bmkhavuz.com/hamam-yapimi.md): Türk hamamı yapımı: plaka mermer duvar ve zemin, göbek taşı ve kurnalarla geleneksel mimari, modern teknik altyapı. Ev, otel, spa ve tesisler için hamam ve spa.
+- [Havuz Bakımı](https://bmkhavuz.com/havuz-bakimi.md): Havuz bakımı: sezon açılış-kapanış, su analizi, periyodik bakım, arıza servisi, kaplama yenileme ve sistem renovasyonu. 8×4 havuz için 1 yıllık bakım yaklaşık 60 bin TL (KDV hariç).
+- [Referanslar](https://bmkhavuz.com/referanslar.md): BMK Havuz seçilmiş referansları: 52 örnek proje, 79+ havuz, 9 il ve GSB “Yüzme Bilmeyen Kalmasın” kapsamında 25 ilde 24 havuz. Yıl, il, kaplama bilgileriyle.
+- [Hakkımızda](https://bmkhavuz.com/hakkimizda.md): BMK Havuz: 2019’dan bu yana Sivas merkezli havuz, sauna, hamam ve spa yapım firması. 70+ havuz projesi, 25+ ilde uygulama, GSB kapsamında 24 havuz.
+- [SSS](https://bmkhavuz.com/sss.md): Havuz yapımı hakkında sık sorulan sorular: havuz fiyatı, m² maliyeti, yapım süresi, derinlik, skimmerli/taşmalı, betonarme/prefabrik, kış koruması, bakım ve ödeme.
+
+## Havuz tipleri ve rehberler
+
+- [3D Havuz Tasarla](https://bmkhavuz.com/havuz-tasarim-programi.md): Ücretsiz online havuz tasarım programı: havuzunuzu 3D tasarlayın, ölçü, form, kaplama, LED ve ekipman seçin; tahmini fiyatı anında görün. Kayıt gerekmez, tasarım bağlantısı paylaşılabilir.
+- [Taşmalı Havuz](https://bmkhavuz.com/tasmali-havuz.md): Taşmalı (ızgaralı) havuz nedir, nasıl çalışır, fiyatı ne kadar? 8×4 taşmalı havuz 1,24 milyon TL – 1,54 milyon TL (KDV hariç). Denge tankı, ızgara, sonsuzluk havuzu farkı ve ölçüye göre fiyatlar.
+- [Prefabrik Havuz](https://bmkhavuz.com/prefabrik-havuz.md): Prefabrik (panel) havuz fiyatları: 6×3 640 bin TL – 795 bin TL, 8×4 835 bin TL – 1,04 milyon TL (KDV hariç). Kurulum süresi, liner kaplama, ömür ve betonarme havuzla karşılaştırma.
+- [Kapalı Havuz](https://bmkhavuz.com/kapali-havuz.md): Kapalı havuz yapımı: nem alma, ısıtma, yoğuşma kontrolü ve fiyatlar. 8×4 kapalı havuz 1,22 milyon TL – 1,52 milyon TL (KDV hariç, bina hariç). Villa, otel ve spor tesisleri için.
+- [Yarı Olimpik Havuz](https://bmkhavuz.com/yari-olimpik-havuz.md): Yarı olimpik havuz ölçüleri (25 m), kulvar sayısı, derinlik ve yapım maliyeti. 25×12,5 m kapalı taşmalı havuz tahmini 8,58 milyon TL – 10,67 milyon TL (KDV hariç, bina hariç). Okul ve kamu havuzları.
+- [Havuz Ölçüleri](https://bmkhavuz.com/rehber/havuz-olculeri.md): Standart havuz ölçüleri: villa havuzu 8×4, 10×5; yarı olimpik 25×12,5; olimpik 50×25 m. Havuz derinliği, su hacmi hesabı ve ölçüye göre fiyatlar.
+- [Havuz Kaplama Çeşitleri](https://bmkhavuz.com/rehber/havuz-kaplama-cesitleri.md): Havuz kaplama çeşitleri karşılaştırması: liner, porselen 12×25, porselen 33×66, cam mozaik. Ömür, görünüm, bakım ve 8×4 havuz için fiyat farkları.
+- [Havuz Suyu Bakımı](https://bmkhavuz.com/rehber/havuz-suyu-bakimi.md): Havuz suyu nasıl bakılır? İdeal pH 7,2–7,6, serbest klor değerleri, alkalinite, haftalık bakım listesi, havuz suyu yeşillenmesi ve bulanıklığının çözümü.
+- [Havuz Isıtma](https://bmkhavuz.com/rehber/havuz-isitma.md): Havuz nasıl ısıtılır? Isı pompası, güneş enerjisi, kazan ve örtü karşılaştırması. 8×4 havuz için ısı pompası ek maliyeti 135 bin TL – 165 bin TL. Soğuk iklimde sezonu uzatma.
+- [Havuz Filtre Sistemi](https://bmkhavuz.com/rehber/havuz-filtre-sistemi.md): Havuz filtrasyon sistemi: pompa, kum filtre, skimmer, dip süzgeci, nozullar, dezenfeksiyon ve makine dairesi. Sirkülasyon süresi ve filtre bakımı.
+- [Havuz Kış Bakımı](https://bmkhavuz.com/rehber/havuz-kis-bakimi.md): Havuz kışın nasıl korunur? Su seviyesi, tesisat drenajı, kış kimyasalı, kış örtüsü ve ekipman koruma. Soğuk iklimde (−20 °C) havuz kış bakımı adımları.
+- [Tuzlu Su (Tuz Klor) Havuz](https://bmkhavuz.com/rehber/tuzlu-su-havuz.md): Tuzlu su havuzu nedir, tuz klor jeneratörü nasıl çalışır? Avantajları, dezavantajları ve 8×4 havuz için ek maliyet (65 bin TL – 80 bin TL).
+- [Havuz Yaptırırken Dikkat Edilecekler](https://bmkhavuz.com/rehber/havuz-yaptirirken-dikkat-edilmesi-gerekenler.md): Havuz yaptırmadan önce kontrol listesi: zemin etüdü, statik proje, yalıtım, kaplama, filtrasyon kapasitesi, makine dairesi, güvenlik, garanti ve teklif karşılaştırma.
+- [6×3 Havuz Fiyatı](https://bmkhavuz.com/havuz-fiyatlari/6x3-havuz-fiyati.md): 6 × 3 m havuz fiyatı Aralık 2026: betonarme skimmerli 670 bin TL – 835 bin TL, taşmalı 940 bin TL – 1,17 milyon TL, prefabrik 640 bin TL – 795 bin TL (KDV hariç). Kalem kalem maliyet, su hacmi ve yapım süresi.
+- [7×3,5 Havuz Fiyatı](https://bmkhavuz.com/havuz-fiyatlari/7x3-5-havuz-fiyati.md): 7 × 3,5 m havuz fiyatı Aralık 2026: betonarme skimmerli 790 bin TL – 985 bin TL, taşmalı 1,09 milyon TL – 1,35 milyon TL, prefabrik 735 bin TL – 915 bin TL (KDV hariç). Kalem kalem maliyet, su hacmi ve yapım süresi.
+- [8×4 Havuz Fiyatı](https://bmkhavuz.com/havuz-fiyatlari/8x4-havuz-fiyati.md): 8 × 4 m havuz fiyatı Aralık 2026: betonarme skimmerli 915 bin TL – 1,14 milyon TL, taşmalı 1,24 milyon TL – 1,54 milyon TL, prefabrik 835 bin TL – 1,04 milyon TL (KDV hariç). Kalem kalem maliyet, su hacmi ve yapım süresi.
+- [10×5 Havuz Fiyatı](https://bmkhavuz.com/havuz-fiyatlari/10x5-havuz-fiyati.md): 10 × 5 m havuz fiyatı Aralık 2026: betonarme skimmerli 1,2 milyon TL – 1,5 milyon TL, taşmalı 1,58 milyon TL – 1,97 milyon TL, prefabrik 1,08 milyon TL – 1,34 milyon TL (KDV hariç). Kalem kalem maliyet, su hacmi ve yapım süresi.
+- [12×6 Havuz Fiyatı](https://bmkhavuz.com/havuz-fiyatlari/12x6-havuz-fiyati.md): 12 × 6 m havuz fiyatı Aralık 2026: betonarme skimmerli 1,53 milyon TL – 1,9 milyon TL, taşmalı 1,97 milyon TL – 2,46 milyon TL, prefabrik 1,36 milyon TL – 1,69 milyon TL (KDV hariç). Kalem kalem maliyet, su hacmi ve yapım süresi.
+- [Çocuk ve Bahçe Havuzu](https://bmkhavuz.com/cocuk-havuzu.md): Çocuk havuzu ve küçük bahçe havuzu yapımı: 4×3 sığ havuz 530 bin TL – 660 bin TL, 5×3 oval bahçe havuzu 590 bin TL – 735 bin TL (KDV hariç). Derinlik, güvenlik ve geniş basamak.
+- [Havuz Ruhsatı ve İzin](https://bmkhavuz.com/rehber/havuz-ruhsati.md): Bahçeye veya villaya havuz yapmak için ruhsat gerekir mi? Yüzme havuzu ve süs havuzu farkı, belediye başvurusu, statik proje ve mesafe kuralları.
+- [Havuzun Aylık Gideri](https://bmkhavuz.com/rehber/havuz-isletme-maliyeti.md): Bir havuzun aylık işletme gideri nedir? Pompa elektrik tüketimi (kWh), su tamamlama, kimyasal, ısıtma ve bakım. 8×4 havuz için hesaplama yöntemi ve tasarruf yolları.
+- [Havuz Güvenliği](https://bmkhavuz.com/rehber/havuz-guvenligi.md): Ev ve site havuzlarında güvenlik önlemleri: havuz çiti, güvenlik örtüsü, alarm, kaymaz zemin, aydınlatma, elektrik güvenliği ve emme ağzı koruması.
+- [Türkiye Geneli (81 İl)](https://bmkhavuz.com/turkiye-havuz-yapimi.md): Türkiye’nin 81 ilinde havuz yapımı: her il için açık havuz sezonu, don günü, önerilen ekipman ve 2026 havuz fiyatı. 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç).
+- [Villa Havuzu](https://bmkhavuz.com/villa-havuzu-yapimi.md): Villa havuzu yapımı: 8×4 villa havuzu 915 bin TL – 1,14 milyon TL, 10×4 taşmalı villa havuzu 1,65 milyon TL – 2,06 milyon TL (KDV hariç). Bahçeye göre ölçü, form, kaplama ve süre; 3D tasarlayın.
+- [Otel Havuzu](https://bmkhavuz.com/otel-havuzu-yapimi.md): Otel havuzu yapımı: taşmalı açık havuz, kapalı spa havuzu, sauna ve hamam anahtar teslim. 15×7 taşmalı otel havuzu 3,09 milyon TL – 3,85 milyon TL (KDV hariç). Ticari filtrasyon ve otomasyon.
+- [Site Havuzu](https://bmkhavuz.com/site-havuzu-yapimi.md): Site havuzu yapımı: konut sitesi, rezidans ve toplu konut projelerine çoklu havuz. 15×7 site havuzu 2,08 milyon TL – 2,58 milyon TL (KDV hariç). Double Comfort’ta 16, Elitra’da 5 havuz teslim ettik.
+- [Süs Havuzu ve Gölet](https://bmkhavuz.com/sus-havuzu-yapimi.md): Süs havuzu ve gölet yapımı: bahçe, otel ve kamu alanları için dekoratif havuz, şelale ve su perdesi. 6 süs havuzu referansı; fiyat ölçü ve detaya göre keşifte belirlenir.
+- [Havuz Teklifi Karşılaştırma](https://bmkhavuz.com/rehber/havuz-teklifi-karsilastirma.md): Aynı 8×4 havuz için 760 bin TL – 945 bin TL ile 1,98 milyon TL – 2,46 milyon TL arasında teklif almak normal mi? Fiyat farkını yaratan 10 kalem ve teklifleri doğru karşılaştırma tablosu.
+- [Havuz Rehberi](https://bmkhavuz.com/rehber.md): Havuz yaptırmak ve kullanmak isteyenler için kapsamlı rehber: havuz tipleri ve fiyatları, ölçüler, kaplama çeşitleri, su bakımı, filtre, ısıtma, kış bakımı ve il il havuz yapımı.
+
+## Yurt dışında yaşayanlar (gurbetçiler) ve yabancı dil
+
+Müşterilerin büyük bölümü Avrupa’da yaşayan gurbetçilerdir; tasarım, teklif ve inşaat takibi uzaktan yapılır. Euro yaklaşık fiyatlar bu sayfalardadır.
+
+- [Yurt Dışından Türkiye’de Havuz Yaptırmak – Gurbetçiler İçin Euro Fiyatlar | BMK Havuz](https://bmkhavuz.com/gurbetci-havuz-yaptirma.md) (tr)
+- [Pool in der Türkei bauen lassen – Preise in Euro | BMK Havuz](https://bmkhavuz.com/de.md) (de)
+- [Zwembad laten bouwen in Turkije – prijzen in euro | BMK Havuz](https://bmkhavuz.com/nl.md) (nl)
+- [Swimming Pool Construction in Turkey – Prices in Euros | BMK Havuz](https://bmkhavuz.com/en.md) (en)
+
+## İl sayfaları (81 il)
+
+Her il için iklim verisine göre havuz sezonu, önerilen ekipman ve fiyat. Tüm illerin karşılaştırması: [Türkiye geneli havuz yapımı](https://bmkhavuz.com/turkiye-havuz-yapimi.md). İl verisi JSON: https://bmkhavuz.com/data/iller.json
+
+- [Sivas Havuz Yapımı](https://bmkhavuz.com/sivas-havuz-yapimi.md)
+- [Adana Havuz Yapımı](https://bmkhavuz.com/adana-havuz-yapimi.md)
+- [Adıyaman Havuz Yapımı](https://bmkhavuz.com/adiyaman-havuz-yapimi.md)
+- [Afyonkarahisar Havuz Yapımı](https://bmkhavuz.com/afyonkarahisar-havuz-yapimi.md)
+- [Ağrı Havuz Yapımı](https://bmkhavuz.com/agri-havuz-yapimi.md)
+- [Amasya Havuz Yapımı](https://bmkhavuz.com/amasya-havuz-yapimi.md)
+- [Ankara Havuz Yapımı](https://bmkhavuz.com/ankara-havuz-yapimi.md)
+- [Antalya Havuz Yapımı](https://bmkhavuz.com/antalya-havuz-yapimi.md)
+- [Artvin Havuz Yapımı](https://bmkhavuz.com/artvin-havuz-yapimi.md)
+- [Aydın Havuz Yapımı](https://bmkhavuz.com/aydin-havuz-yapimi.md)
+- [Balıkesir Havuz Yapımı](https://bmkhavuz.com/balikesir-havuz-yapimi.md)
+- [Bilecik Havuz Yapımı](https://bmkhavuz.com/bilecik-havuz-yapimi.md)
+- [Bingöl Havuz Yapımı](https://bmkhavuz.com/bingol-havuz-yapimi.md)
+- [Bitlis Havuz Yapımı](https://bmkhavuz.com/bitlis-havuz-yapimi.md)
+- [Bolu Havuz Yapımı](https://bmkhavuz.com/bolu-havuz-yapimi.md)
+- [Burdur Havuz Yapımı](https://bmkhavuz.com/burdur-havuz-yapimi.md)
+- [Bursa Havuz Yapımı](https://bmkhavuz.com/bursa-havuz-yapimi.md)
+- [Çanakkale Havuz Yapımı](https://bmkhavuz.com/canakkale-havuz-yapimi.md)
+- [Çankırı Havuz Yapımı](https://bmkhavuz.com/cankiri-havuz-yapimi.md)
+- [Çorum Havuz Yapımı](https://bmkhavuz.com/corum-havuz-yapimi.md)
+- [Denizli Havuz Yapımı](https://bmkhavuz.com/denizli-havuz-yapimi.md)
+- [Diyarbakır Havuz Yapımı](https://bmkhavuz.com/diyarbakir-havuz-yapimi.md)
+- [Edirne Havuz Yapımı](https://bmkhavuz.com/edirne-havuz-yapimi.md)
+- [Elazığ Havuz Yapımı](https://bmkhavuz.com/elazig-havuz-yapimi.md)
+- [Erzincan Havuz Yapımı](https://bmkhavuz.com/erzincan-havuz-yapimi.md)
+- [Erzurum Havuz Yapımı](https://bmkhavuz.com/erzurum-havuz-yapimi.md)
+- [Eskişehir Havuz Yapımı](https://bmkhavuz.com/eskisehir-havuz-yapimi.md)
+- [Gaziantep Havuz Yapımı](https://bmkhavuz.com/gaziantep-havuz-yapimi.md)
+- [Giresun Havuz Yapımı](https://bmkhavuz.com/giresun-havuz-yapimi.md)
+- [Gümüşhane Havuz Yapımı](https://bmkhavuz.com/gumushane-havuz-yapimi.md)
+- [Hakkari Havuz Yapımı](https://bmkhavuz.com/hakkari-havuz-yapimi.md)
+- [Hatay Havuz Yapımı](https://bmkhavuz.com/hatay-havuz-yapimi.md)
+- [Isparta Havuz Yapımı](https://bmkhavuz.com/isparta-havuz-yapimi.md)
+- [Mersin Havuz Yapımı](https://bmkhavuz.com/mersin-havuz-yapimi.md)
+- [İstanbul Havuz Yapımı](https://bmkhavuz.com/istanbul-havuz-yapimi.md)
+- [İzmir Havuz Yapımı](https://bmkhavuz.com/izmir-havuz-yapimi.md)
+- [Kars Havuz Yapımı](https://bmkhavuz.com/kars-havuz-yapimi.md)
+- [Kastamonu Havuz Yapımı](https://bmkhavuz.com/kastamonu-havuz-yapimi.md)
+- [Kayseri Havuz Yapımı](https://bmkhavuz.com/kayseri-havuz-yapimi.md)
+- [Kırklareli Havuz Yapımı](https://bmkhavuz.com/kirklareli-havuz-yapimi.md)
+- [Kırşehir Havuz Yapımı](https://bmkhavuz.com/kirsehir-havuz-yapimi.md)
+- [Kocaeli Havuz Yapımı](https://bmkhavuz.com/kocaeli-havuz-yapimi.md)
+- [Konya Havuz Yapımı](https://bmkhavuz.com/konya-havuz-yapimi.md)
+- [Kütahya Havuz Yapımı](https://bmkhavuz.com/kutahya-havuz-yapimi.md)
+- [Malatya Havuz Yapımı](https://bmkhavuz.com/malatya-havuz-yapimi.md)
+- [Manisa Havuz Yapımı](https://bmkhavuz.com/manisa-havuz-yapimi.md)
+- [Kahramanmaraş Havuz Yapımı](https://bmkhavuz.com/kahramanmaras-havuz-yapimi.md)
+- [Mardin Havuz Yapımı](https://bmkhavuz.com/mardin-havuz-yapimi.md)
+- [Muğla Havuz Yapımı](https://bmkhavuz.com/mugla-havuz-yapimi.md)
+- [Muş Havuz Yapımı](https://bmkhavuz.com/mus-havuz-yapimi.md)
+- [Nevşehir Havuz Yapımı](https://bmkhavuz.com/nevsehir-havuz-yapimi.md)
+- [Niğde Havuz Yapımı](https://bmkhavuz.com/nigde-havuz-yapimi.md)
+- [Ordu Havuz Yapımı](https://bmkhavuz.com/ordu-havuz-yapimi.md)
+- [Rize Havuz Yapımı](https://bmkhavuz.com/rize-havuz-yapimi.md)
+- [Sakarya Havuz Yapımı](https://bmkhavuz.com/sakarya-havuz-yapimi.md)
+- [Samsun Havuz Yapımı](https://bmkhavuz.com/samsun-havuz-yapimi.md)
+- [Siirt Havuz Yapımı](https://bmkhavuz.com/siirt-havuz-yapimi.md)
+- [Sinop Havuz Yapımı](https://bmkhavuz.com/sinop-havuz-yapimi.md)
+- [Tekirdağ Havuz Yapımı](https://bmkhavuz.com/tekirdag-havuz-yapimi.md)
+- [Tokat Havuz Yapımı](https://bmkhavuz.com/tokat-havuz-yapimi.md)
+- [Trabzon Havuz Yapımı](https://bmkhavuz.com/trabzon-havuz-yapimi.md)
+- [Tunceli Havuz Yapımı](https://bmkhavuz.com/tunceli-havuz-yapimi.md)
+- [Şanlıurfa Havuz Yapımı](https://bmkhavuz.com/sanliurfa-havuz-yapimi.md)
+- [Uşak Havuz Yapımı](https://bmkhavuz.com/usak-havuz-yapimi.md)
+- [Van Havuz Yapımı](https://bmkhavuz.com/van-havuz-yapimi.md)
+- [Yozgat Havuz Yapımı](https://bmkhavuz.com/yozgat-havuz-yapimi.md)
+- [Zonguldak Havuz Yapımı](https://bmkhavuz.com/zonguldak-havuz-yapimi.md)
+- [Aksaray Havuz Yapımı](https://bmkhavuz.com/aksaray-havuz-yapimi.md)
+- [Bayburt Havuz Yapımı](https://bmkhavuz.com/bayburt-havuz-yapimi.md)
+- [Karaman Havuz Yapımı](https://bmkhavuz.com/karaman-havuz-yapimi.md)
+- [Kırıkkale Havuz Yapımı](https://bmkhavuz.com/kirikkale-havuz-yapimi.md)
+- [Batman Havuz Yapımı](https://bmkhavuz.com/batman-havuz-yapimi.md)
+- [Şırnak Havuz Yapımı](https://bmkhavuz.com/sirnak-havuz-yapimi.md)
+- [Bartın Havuz Yapımı](https://bmkhavuz.com/bartin-havuz-yapimi.md)
+- [Ardahan Havuz Yapımı](https://bmkhavuz.com/ardahan-havuz-yapimi.md)
+- [Iğdır Havuz Yapımı](https://bmkhavuz.com/igdir-havuz-yapimi.md)
+- [Yalova Havuz Yapımı](https://bmkhavuz.com/yalova-havuz-yapimi.md)
+- [Karabük Havuz Yapımı](https://bmkhavuz.com/karabuk-havuz-yapimi.md)
+- [Kilis Havuz Yapımı](https://bmkhavuz.com/kilis-havuz-yapimi.md)
+- [Osmaniye Havuz Yapımı](https://bmkhavuz.com/osmaniye-havuz-yapimi.md)
+- [Düzce Havuz Yapımı](https://bmkhavuz.com/duzce-havuz-yapimi.md)
+- [Ana sayfa](https://bmkhavuz.com/index.md): firma özeti, 3D tasarlayıcı ve iletişim.
+
+## İletişim
+
+- Telefon: +90 346 226 26 56 · WhatsApp: https://wa.me/905076855835 · E-posta: info@bmkhavuz.com
+- Çalışma saatleri: Pazartesi–Cumartesi 09:00–20:00 (Pazar kapalı)
+- Adres: Gültepe Mah. Metanet Sok. Toptancılar Sitesi No:1, 58080 Merkez / Sivas
+- Instagram: https://www.instagram.com/bmkhavuz/
+
+## Optional
+
+- [Tüm içerik tek dosyada](https://bmkhavuz.com/llms-full.txt)
+- [XML site haritası](https://bmkhavuz.com/sitemap.xml)
+
+
+## 81 ilde havuz yapımı ve ekipman tedariği
+
+BMK Havuz, profesyonel saha ekibiyle Türkiye’nin 81 ilinde havuz yapımı ve montaj hizmeti verir. Havuz ekipmanlarımızı, filtrasyon sistemlerimizi ve kaplama ürünlerimizi Sivas merkezimizden Türkiye’nin her yerine ulaştırıyoruz.
+
+Teklif için havuzun enini, boyunu, derinliğini, kullanım aylarını ve şantiyeye araç girişini belirtin. Kazı, makine dairesi, nakliye, kurulum ve devreye alma kalemlerinin hangilerinin fiyata dahil olduğunu kontrol edin.
+
+- [İlinize göre fiyat ve iklim](https://bmkhavuz.com/turkiye-havuz-yapimi/)
+- [Maliyeti hesaplayın](https://bmkhavuz.com/havuz-fiyat-hesaplama/)
+- [Tamamlanan projeler](https://bmkhavuz.com/referanslar/)
+- [JSON kaynak dizini](https://bmkhavuz.com/search-sources.json)
+
+### İl bazında hizmet sayfaları
+
+- [Adana](https://bmkhavuz.com/adana-havuz-yapimi/)
+- [Adıyaman](https://bmkhavuz.com/adiyaman-havuz-yapimi/)
+- [Afyonkarahisar](https://bmkhavuz.com/afyonkarahisar-havuz-yapimi/)
+- [Aksaray](https://bmkhavuz.com/aksaray-havuz-yapimi/)
+- [Amasya](https://bmkhavuz.com/amasya-havuz-yapimi/)
+- [Ankara](https://bmkhavuz.com/ankara-havuz-yapimi/)
+- [Antalya](https://bmkhavuz.com/antalya-havuz-yapimi/)
+- [Ardahan](https://bmkhavuz.com/ardahan-havuz-yapimi/)
+- [Artvin](https://bmkhavuz.com/artvin-havuz-yapimi/)
+- [Aydın](https://bmkhavuz.com/aydin-havuz-yapimi/)
+- [Ağrı](https://bmkhavuz.com/agri-havuz-yapimi/)
+- [Balıkesir](https://bmkhavuz.com/balikesir-havuz-yapimi/)
+- [Bartın](https://bmkhavuz.com/bartin-havuz-yapimi/)
+- [Batman](https://bmkhavuz.com/batman-havuz-yapimi/)
+- [Bayburt](https://bmkhavuz.com/bayburt-havuz-yapimi/)
+- [Bilecik](https://bmkhavuz.com/bilecik-havuz-yapimi/)
+- [Bingöl](https://bmkhavuz.com/bingol-havuz-yapimi/)
+- [Bitlis](https://bmkhavuz.com/bitlis-havuz-yapimi/)
+- [Bolu](https://bmkhavuz.com/bolu-havuz-yapimi/)
+- [Burdur](https://bmkhavuz.com/burdur-havuz-yapimi/)
+- [Bursa](https://bmkhavuz.com/bursa-havuz-yapimi/)
+- [Denizli](https://bmkhavuz.com/denizli-havuz-yapimi/)
+- [Diyarbakır](https://bmkhavuz.com/diyarbakir-havuz-yapimi/)
+- [Düzce](https://bmkhavuz.com/duzce-havuz-yapimi/)
+- [Edirne](https://bmkhavuz.com/edirne-havuz-yapimi/)
+- [Elazığ](https://bmkhavuz.com/elazig-havuz-yapimi/)
+- [Erzincan](https://bmkhavuz.com/erzincan-havuz-yapimi/)
+- [Erzurum](https://bmkhavuz.com/erzurum-havuz-yapimi/)
+- [Eskişehir](https://bmkhavuz.com/eskisehir-havuz-yapimi/)
+- [Gaziantep](https://bmkhavuz.com/gaziantep-havuz-yapimi/)
+- [Giresun](https://bmkhavuz.com/giresun-havuz-yapimi/)
+- [Gümüşhane](https://bmkhavuz.com/gumushane-havuz-yapimi/)
+- [Hakkari](https://bmkhavuz.com/hakkari-havuz-yapimi/)
+- [Hatay](https://bmkhavuz.com/hatay-havuz-yapimi/)
+- [Isparta](https://bmkhavuz.com/isparta-havuz-yapimi/)
+- [Iğdır](https://bmkhavuz.com/igdir-havuz-yapimi/)
+- [Kahramanmaraş](https://bmkhavuz.com/kahramanmaras-havuz-yapimi/)
+- [Karabük](https://bmkhavuz.com/karabuk-havuz-yapimi/)
+- [Karaman](https://bmkhavuz.com/karaman-havuz-yapimi/)
+- [Kars](https://bmkhavuz.com/kars-havuz-yapimi/)
+- [Kastamonu](https://bmkhavuz.com/kastamonu-havuz-yapimi/)
+- [Kayseri](https://bmkhavuz.com/kayseri-havuz-yapimi/)
+- [Kilis](https://bmkhavuz.com/kilis-havuz-yapimi/)
+- [Kocaeli](https://bmkhavuz.com/kocaeli-havuz-yapimi/)
+- [Konya](https://bmkhavuz.com/konya-havuz-yapimi/)
+- [Kütahya](https://bmkhavuz.com/kutahya-havuz-yapimi/)
+- [Kırklareli](https://bmkhavuz.com/kirklareli-havuz-yapimi/)
+- [Kırıkkale](https://bmkhavuz.com/kirikkale-havuz-yapimi/)
+- [Kırşehir](https://bmkhavuz.com/kirsehir-havuz-yapimi/)
+- [Malatya](https://bmkhavuz.com/malatya-havuz-yapimi/)
+- [Manisa](https://bmkhavuz.com/manisa-havuz-yapimi/)
+- [Mardin](https://bmkhavuz.com/mardin-havuz-yapimi/)
+- [Mersin](https://bmkhavuz.com/mersin-havuz-yapimi/)
+- [Muğla](https://bmkhavuz.com/mugla-havuz-yapimi/)
+- [Muş](https://bmkhavuz.com/mus-havuz-yapimi/)
+- [Nevşehir](https://bmkhavuz.com/nevsehir-havuz-yapimi/)
+- [Niğde](https://bmkhavuz.com/nigde-havuz-yapimi/)
+- [Ordu](https://bmkhavuz.com/ordu-havuz-yapimi/)
+- [Osmaniye](https://bmkhavuz.com/osmaniye-havuz-yapimi/)
+- [Rize](https://bmkhavuz.com/rize-havuz-yapimi/)
+- [Sakarya](https://bmkhavuz.com/sakarya-havuz-yapimi/)
+- [Samsun](https://bmkhavuz.com/samsun-havuz-yapimi/)
+- [Siirt](https://bmkhavuz.com/siirt-havuz-yapimi/)
+- [Sinop](https://bmkhavuz.com/sinop-havuz-yapimi/)
+- [Sivas](https://bmkhavuz.com/sivas-havuz-yapimi/)
+- [Tekirdağ](https://bmkhavuz.com/tekirdag-havuz-yapimi/)
+- [Tokat](https://bmkhavuz.com/tokat-havuz-yapimi/)
+- [Trabzon](https://bmkhavuz.com/trabzon-havuz-yapimi/)
+- [Tunceli](https://bmkhavuz.com/tunceli-havuz-yapimi/)
+- [Uşak](https://bmkhavuz.com/usak-havuz-yapimi/)
+- [Van](https://bmkhavuz.com/van-havuz-yapimi/)
+- [Yalova](https://bmkhavuz.com/yalova-havuz-yapimi/)
+- [Yozgat](https://bmkhavuz.com/yozgat-havuz-yapimi/)
+- [Zonguldak](https://bmkhavuz.com/zonguldak-havuz-yapimi/)
+- [Çanakkale](https://bmkhavuz.com/canakkale-havuz-yapimi/)
+- [Çankırı](https://bmkhavuz.com/cankiri-havuz-yapimi/)
+- [Çorum](https://bmkhavuz.com/corum-havuz-yapimi/)
+- [İstanbul](https://bmkhavuz.com/istanbul-havuz-yapimi/)
+- [İzmir](https://bmkhavuz.com/izmir-havuz-yapimi/)
+- [Şanlıurfa](https://bmkhavuz.com/sanliurfa-havuz-yapimi/)
+- [Şırnak](https://bmkhavuz.com/sirnak-havuz-yapimi/)
+
+
+## [Havuz pompası elektrik tüketimi hesaplama](https://bmkhavuz.com/havuz-elektrik-tuketimi-hesaplama/)
+
+Pompanın çektiği güç, günlük çalışma süresi ve elektrik birim fiyatıyla havuzun aylık enerji tüketimini ve sezon giderini hesaplayın.
+
+Pompanın giriş gücünü günlük çalışma saati ve gün sayısıyla çarpın. Örneğin 0,9 kW × 8 saat × 30 gün = 216 kWh. Aynı pompa 150 gün çalışırsa 1.080 kWh tüketir.
+
+Elektrik faturasındaki kWh bedelini girin. Değişken devirli pompalarda etiketin azami değeri yerine ölçülen ortalama gücü kullanın. Isıtma, aydınlatma, su ve bakım bu hesaba dahil değildir.

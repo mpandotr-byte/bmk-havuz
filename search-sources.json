@@ -1,0 +1,955 @@
+{
+  "site": "https://bmkhavuz.com",
+  "pages": [
+    {
+      "url": "https://bmkhavuz.com/",
+      "title": "Havuz Yapımı ve Havuz Fiyatları 2026 | 81 İlde Hizmet – BMK Havuz",
+      "language": "tr",
+      "description": "Havuzunuzu 3D tasarlayın, fiyatını anında görün: 8×4 villa havuzu 915 bin TL – 1,14 milyon TL (KDV hariç). Sivas merkezli BMK Havuz, 81 ilde havuz, sauna ve hamam yapar; 2019’dan beri 70+ havuz."
+    },
+    {
+      "url": "https://bmkhavuz.com/havuz-fiyatlari/",
+      "title": "Havuz Fiyatları 2026 – Ölçüye Göre Havuz Yapım Maliyeti | BMK Havuz",
+      "language": "tr",
+      "description": "2026 havuz fiyatları: 8×4 villa havuzu 915 bin TL – 1,14 milyon TL (KDV hariç). 6×3’ten 15×7’ye ölçü, skimmerli/taşmalı, prefabrik, kapalı havuz ve ekstra maliyet tabloları."
+    },
+    {
+      "url": "https://bmkhavuz.com/havuz-fiyat-hesaplama/",
+      "title": "Havuz Fiyat Hesaplama – Ücretsiz Havuz Maliyet Hesabı | BMK Havuz",
+      "language": "tr",
+      "description": "Havuz fiyatı hesaplama aracı: ölçü, derinlik, sistem, kaplama ve ekipmanı seçin; KDV hariç tahmini fiyatı, kalemleri ve yapım süresini anında görün. API ve yapay zekâ (MCP) erişimi."
+    },
+    {
+      "url": "https://bmkhavuz.com/havuz-tasarim-programi/",
+      "title": "Online 3D Havuz Tasarım Programı – Kendi Havuzunu Tasarla, Fiyatını Gör | BMK Havuz",
+      "language": "tr",
+      "description": "Ücretsiz online havuz tasarım programı: havuzunuzu 3D tasarlayın, ölçü, form, kaplama, LED ve ekipman seçin; tahmini fiyatı anında görün. Kayıt gerekmez, tasarım bağlantısı paylaşılabilir."
+    },
+    {
+      "url": "https://bmkhavuz.com/havuz-yapimi/",
+      "title": "Havuz Nasıl Yapılır? Adım Adım Havuz Yapımı Rehberi | BMK Havuz",
+      "language": "tr",
+      "description": "Havuz yapımı adım adım: keşif, proje, kazı, betonarme, yalıtım, kaplama, filtrasyon ve teslim. Betonarme vs prefabrik, skimmerli vs taşmalı, kaplama seçimi ve süreler."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-havuz-yapimi/",
+      "title": "Sivas Havuz Yapımı – Havuz Firması, Fiyatları ve Referanslar | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas havuz yapımı: Sivas merkezli BMK Havuz; 38+ Sivas projesi, dona dayanıklı havuz, sauna ve hamam. Sivas’ta 8×4 havuz fiyatı 915 bin TL – 1,14 milyon TL (KDV hariç)."
+    },
+    {
+      "url": "https://bmkhavuz.com/sauna-yapimi/",
+      "title": "Sauna Yapımı – Fin Çamı Sauna, Ev ve Tesis İçin | BMK Havuz",
+      "language": "tr",
+      "description": "Sauna yapımı: Fin çamı duvar ve Ayous oturma ile ev, villa, otel ve spor tesisleri için özel ölçü sauna. 11 sauna referansı. Sivas ve tüm Türkiye."
+    },
+    {
+      "url": "https://bmkhavuz.com/hamam-yapimi/",
+      "title": "Türk Hamamı Yapımı – Mermer Hamam ve Spa | BMK Havuz",
+      "language": "tr",
+      "description": "Türk hamamı yapımı: plaka mermer duvar ve zemin, göbek taşı ve kurnalarla geleneksel mimari, modern teknik altyapı. Ev, otel, spa ve tesisler için hamam ve spa."
+    },
+    {
+      "url": "https://bmkhavuz.com/havuz-bakimi/",
+      "title": "Havuz Bakımı ve Renovasyon – Sezon Açılış, Kapanış, Servis | BMK Havuz",
+      "language": "tr",
+      "description": "Havuz bakımı: sezon açılış-kapanış, su analizi, periyodik bakım, arıza servisi, kaplama yenileme ve sistem renovasyonu. 8×4 havuz için 1 yıllık bakım yaklaşık 60 bin TL (KDV hariç)."
+    },
+    {
+      "url": "https://bmkhavuz.com/referanslar/",
+      "title": "Havuz, Sauna ve Hamam Referansları (2019–2025) | BMK Havuz",
+      "language": "tr",
+      "description": "BMK Havuz seçilmiş referansları: 52 örnek proje, 79+ havuz, 9 il ve GSB “Yüzme Bilmeyen Kalmasın” kapsamında 25 ilde 24 havuz. Yıl, il, kaplama bilgileriyle."
+    },
+    {
+      "url": "https://bmkhavuz.com/hakkimizda/",
+      "title": "Hakkımızda – BMK Havuz, Sivas Havuz Sauna Spa Hamam Firması",
+      "language": "tr",
+      "description": "BMK Havuz: 2019’dan bu yana Sivas merkezli havuz, sauna, hamam ve spa yapım firması. 70+ havuz projesi, 25+ ilde uygulama, GSB kapsamında 24 havuz."
+    },
+    {
+      "url": "https://bmkhavuz.com/sss/",
+      "title": "Havuz Yapımı Sık Sorulan Sorular – Fiyat, Süre, Kış, Bakım | BMK Havuz",
+      "language": "tr",
+      "description": "Havuz yapımı hakkında sık sorulan sorular: havuz fiyatı, m² maliyeti, yapım süresi, derinlik, skimmerli/taşmalı, betonarme/prefabrik, kış koruması, bakım ve ödeme."
+    },
+    {
+      "url": "https://bmkhavuz.com/tasmali-havuz/",
+      "title": "Taşmalı Havuz Fiyatları 2026 ve Taşmalı Havuz Yapımı | BMK Havuz",
+      "language": "tr",
+      "description": "Taşmalı (ızgaralı) havuz nedir, nasıl çalışır, fiyatı ne kadar? 8×4 taşmalı havuz 1,24 milyon TL – 1,54 milyon TL (KDV hariç). Denge tankı, ızgara, sonsuzluk havuzu farkı ve ölçüye göre fiyatlar."
+    },
+    {
+      "url": "https://bmkhavuz.com/prefabrik-havuz/",
+      "title": "Prefabrik Havuz Fiyatları 2026 – Panel Havuz Yapımı | BMK Havuz",
+      "language": "tr",
+      "description": "Prefabrik (panel) havuz fiyatları: 6×3 640 bin TL – 795 bin TL, 8×4 835 bin TL – 1,04 milyon TL (KDV hariç). Kurulum süresi, liner kaplama, ömür ve betonarme havuzla karşılaştırma."
+    },
+    {
+      "url": "https://bmkhavuz.com/kapali-havuz/",
+      "title": "Kapalı Havuz Yapımı ve Fiyatları 2026 – Nem Alma Dahil | BMK Havuz",
+      "language": "tr",
+      "description": "Kapalı havuz yapımı: nem alma, ısıtma, yoğuşma kontrolü ve fiyatlar. 8×4 kapalı havuz 1,22 milyon TL – 1,52 milyon TL (KDV hariç, bina hariç). Villa, otel ve spor tesisleri için."
+    },
+    {
+      "url": "https://bmkhavuz.com/yari-olimpik-havuz/",
+      "title": "Yarı Olimpik Havuz Yapımı – Ölçüler ve Maliyet | BMK Havuz",
+      "language": "tr",
+      "description": "Yarı olimpik havuz ölçüleri (25 m), kulvar sayısı, derinlik ve yapım maliyeti. 25×12,5 m kapalı taşmalı havuz tahmini 8,58 milyon TL – 10,67 milyon TL (KDV hariç, bina hariç). Okul ve kamu havuzları."
+    },
+    {
+      "url": "https://bmkhavuz.com/rehber/havuz-olculeri/",
+      "title": "Havuz Ölçüleri: Villa, Yarı Olimpik, Olimpik Havuz Boyutları ve Derinlik | BMK Havuz",
+      "language": "tr",
+      "description": "Standart havuz ölçüleri: villa havuzu 8×4, 10×5; yarı olimpik 25×12,5; olimpik 50×25 m. Havuz derinliği, su hacmi hesabı ve ölçüye göre fiyatlar."
+    },
+    {
+      "url": "https://bmkhavuz.com/rehber/havuz-kaplama-cesitleri/",
+      "title": "Havuz Kaplama Çeşitleri: Liner, Porselen, Cam Mozaik – Fiyat ve Ömür | BMK Havuz",
+      "language": "tr",
+      "description": "Havuz kaplama çeşitleri karşılaştırması: liner, porselen 12×25, porselen 33×66, cam mozaik. Ömür, görünüm, bakım ve 8×4 havuz için fiyat farkları."
+    },
+    {
+      "url": "https://bmkhavuz.com/rehber/havuz-suyu-bakimi/",
+      "title": "Havuz Suyu Bakımı: pH, Klor Değerleri, Yeşillenme Çözümü | BMK Havuz",
+      "language": "tr",
+      "description": "Havuz suyu nasıl bakılır? İdeal pH 7,2–7,6, serbest klor değerleri, alkalinite, haftalık bakım listesi, havuz suyu yeşillenmesi ve bulanıklığının çözümü."
+    },
+    {
+      "url": "https://bmkhavuz.com/rehber/havuz-isitma/",
+      "title": "Havuz Isıtma: Isı Pompası, Örtü ve Maliyet | BMK Havuz",
+      "language": "tr",
+      "description": "Havuz nasıl ısıtılır? Isı pompası, güneş enerjisi, kazan ve örtü karşılaştırması. 8×4 havuz için ısı pompası ek maliyeti 135 bin TL – 165 bin TL. Soğuk iklimde sezonu uzatma."
+    },
+    {
+      "url": "https://bmkhavuz.com/rehber/havuz-filtre-sistemi/",
+      "title": "Havuz Filtre Sistemi ve Makine Dairesi Nasıl Çalışır? | BMK Havuz",
+      "language": "tr",
+      "description": "Havuz filtrasyon sistemi: pompa, kum filtre, skimmer, dip süzgeci, nozullar, dezenfeksiyon ve makine dairesi. Sirkülasyon süresi ve filtre bakımı."
+    },
+    {
+      "url": "https://bmkhavuz.com/rehber/havuz-kis-bakimi/",
+      "title": "Havuz Kış Bakımı: Havuzu Kışa Hazırlama Adımları | BMK Havuz",
+      "language": "tr",
+      "description": "Havuz kışın nasıl korunur? Su seviyesi, tesisat drenajı, kış kimyasalı, kış örtüsü ve ekipman koruma. Soğuk iklimde (−20 °C) havuz kış bakımı adımları."
+    },
+    {
+      "url": "https://bmkhavuz.com/rehber/tuzlu-su-havuz/",
+      "title": "Tuzlu Su Havuzu ve Tuz Klor Jeneratörü: Avantajlar ve Maliyet | BMK Havuz",
+      "language": "tr",
+      "description": "Tuzlu su havuzu nedir, tuz klor jeneratörü nasıl çalışır? Avantajları, dezavantajları ve 8×4 havuz için ek maliyet (65 bin TL – 80 bin TL)."
+    },
+    {
+      "url": "https://bmkhavuz.com/rehber/havuz-yaptirirken-dikkat-edilmesi-gerekenler/",
+      "title": "Havuz Yaptırırken Dikkat Edilmesi Gereken 12 Şey | BMK Havuz",
+      "language": "tr",
+      "description": "Havuz yaptırmadan önce kontrol listesi: zemin etüdü, statik proje, yalıtım, kaplama, filtrasyon kapasitesi, makine dairesi, güvenlik, garanti ve teklif karşılaştırma."
+    },
+    {
+      "url": "https://bmkhavuz.com/havuz-fiyatlari/6x3-havuz-fiyati/",
+      "title": "6×3 Havuz Fiyatı 2026 – Kalem Kalem Maliyet | BMK Havuz",
+      "language": "tr",
+      "description": "6 × 3 m havuz fiyatı Aralık 2026: betonarme skimmerli 670 bin TL – 835 bin TL, taşmalı 940 bin TL – 1,17 milyon TL, prefabrik 640 bin TL – 795 bin TL (KDV hariç). Kalem kalem maliyet, su hacmi ve yapım süresi."
+    },
+    {
+      "url": "https://bmkhavuz.com/havuz-fiyatlari/7x3-5-havuz-fiyati/",
+      "title": "7×3,5 Havuz Fiyatı 2026 – Kalem Kalem Maliyet | BMK Havuz",
+      "language": "tr",
+      "description": "7 × 3,5 m havuz fiyatı Aralık 2026: betonarme skimmerli 790 bin TL – 985 bin TL, taşmalı 1,09 milyon TL – 1,35 milyon TL, prefabrik 735 bin TL – 915 bin TL (KDV hariç). Kalem kalem maliyet, su hacmi ve yapım süresi."
+    },
+    {
+      "url": "https://bmkhavuz.com/havuz-fiyatlari/8x4-havuz-fiyati/",
+      "title": "8×4 Havuz Fiyatı 2026 – Kalem Kalem Maliyet | BMK Havuz",
+      "language": "tr",
+      "description": "8 × 4 m havuz fiyatı Aralık 2026: betonarme skimmerli 915 bin TL – 1,14 milyon TL, taşmalı 1,24 milyon TL – 1,54 milyon TL, prefabrik 835 bin TL – 1,04 milyon TL (KDV hariç). Kalem kalem maliyet, su hacmi ve yapım süresi."
+    },
+    {
+      "url": "https://bmkhavuz.com/havuz-fiyatlari/10x5-havuz-fiyati/",
+      "title": "10×5 Havuz Fiyatı 2026 – Kalem Kalem Maliyet | BMK Havuz",
+      "language": "tr",
+      "description": "10 × 5 m havuz fiyatı Aralık 2026: betonarme skimmerli 1,2 milyon TL – 1,5 milyon TL, taşmalı 1,58 milyon TL – 1,97 milyon TL, prefabrik 1,08 milyon TL – 1,34 milyon TL (KDV hariç). Kalem kalem maliyet, su hacmi ve yapım süresi."
+    },
+    {
+      "url": "https://bmkhavuz.com/havuz-fiyatlari/12x6-havuz-fiyati/",
+      "title": "12×6 Havuz Fiyatı 2026 – Kalem Kalem Maliyet | BMK Havuz",
+      "language": "tr",
+      "description": "12 × 6 m havuz fiyatı Aralık 2026: betonarme skimmerli 1,53 milyon TL – 1,9 milyon TL, taşmalı 1,97 milyon TL – 2,46 milyon TL, prefabrik 1,36 milyon TL – 1,69 milyon TL (KDV hariç). Kalem kalem maliyet, su hacmi ve yapım süresi."
+    },
+    {
+      "url": "https://bmkhavuz.com/cocuk-havuzu/",
+      "title": "Çocuk Havuzu ve Küçük Bahçe Havuzu Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Çocuk havuzu ve küçük bahçe havuzu yapımı: 4×3 sığ havuz 530 bin TL – 660 bin TL, 5×3 oval bahçe havuzu 590 bin TL – 735 bin TL (KDV hariç). Derinlik, güvenlik ve geniş basamak."
+    },
+    {
+      "url": "https://bmkhavuz.com/rehber/havuz-ruhsati/",
+      "title": "Havuz Yapmak İçin Ruhsat Gerekir mi? Villa Havuzu İzin Süreci | BMK Havuz",
+      "language": "tr",
+      "description": "Bahçeye veya villaya havuz yapmak için ruhsat gerekir mi? Yüzme havuzu ve süs havuzu farkı, belediye başvurusu, statik proje ve mesafe kuralları."
+    },
+    {
+      "url": "https://bmkhavuz.com/rehber/havuz-isletme-maliyeti/",
+      "title": "Havuzun Aylık Gideri: Elektrik, Su, Kimyasal ve Bakım Maliyeti | BMK Havuz",
+      "language": "tr",
+      "description": "Bir havuzun aylık işletme gideri nedir? Pompa elektrik tüketimi (kWh), su tamamlama, kimyasal, ısıtma ve bakım. 8×4 havuz için hesaplama yöntemi ve tasarruf yolları."
+    },
+    {
+      "url": "https://bmkhavuz.com/rehber/havuz-guvenligi/",
+      "title": "Havuz Güvenliği: Çocuklu Evler İçin Çit, Örtü, Alarm ve Kurallar | BMK Havuz",
+      "language": "tr",
+      "description": "Ev ve site havuzlarında güvenlik önlemleri: havuz çiti, güvenlik örtüsü, alarm, kaymaz zemin, aydınlatma, elektrik güvenliği ve emme ağzı koruması."
+    },
+    {
+      "url": "https://bmkhavuz.com/adana-havuz-yapimi/",
+      "title": "Adana Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Adana havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Adana için açık havuz sezonu Mayıs–Ekim, yılda 3 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/adiyaman-havuz-yapimi/",
+      "title": "Adıyaman Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Adıyaman havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Adıyaman için açık havuz sezonu Haziran–Eylül, yılda 38 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/afyonkarahisar-havuz-yapimi/",
+      "title": "Afyonkarahisar Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Afyonkarahisar havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Afyonkarahisar için açık havuz sezonu Temmuz–Eylül, yılda 96 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/agri-havuz-yapimi/",
+      "title": "Ağrı Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Ağrı havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Ağrı için açık havuz sezonu Temmuz–Ağustos, yılda 152 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/amasya-havuz-yapimi/",
+      "title": "Amasya Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Amasya havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Amasya için açık havuz sezonu Haziran–Eylül, yılda 39 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/ankara-havuz-yapimi/",
+      "title": "Ankara Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Ankara havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Ankara için açık havuz sezonu Haziran–Eylül, yılda 75 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/antalya-havuz-yapimi/",
+      "title": "Antalya Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Antalya havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Antalya için açık havuz sezonu Mayıs–Ekim, yılda 1 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/artvin-havuz-yapimi/",
+      "title": "Artvin Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Artvin havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Artvin için açık havuz sezonu Haziran–Ağustos, yılda 40 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/aydin-havuz-yapimi/",
+      "title": "Aydın Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Aydın havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Aydın için açık havuz sezonu Mayıs–Ekim, yılda 13 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/balikesir-havuz-yapimi/",
+      "title": "Balıkesir Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Balıkesir havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Balıkesir için açık havuz sezonu Haziran–Eylül, yılda 22 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/bilecik-havuz-yapimi/",
+      "title": "Bilecik Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Bilecik havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Bilecik için açık havuz sezonu Haziran–Eylül, yılda 47 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/bingol-havuz-yapimi/",
+      "title": "Bingöl Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Bingöl havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Bingöl için açık havuz sezonu Haziran–Eylül, yılda 94 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/bitlis-havuz-yapimi/",
+      "title": "Bitlis Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Bitlis havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Bitlis için açık havuz sezonu Haziran–Eylül, yılda 118 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/bolu-havuz-yapimi/",
+      "title": "Bolu Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Bolu havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Bolu için açık havuz sezonu Temmuz–Ağustos, yılda 58 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/burdur-havuz-yapimi/",
+      "title": "Burdur Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Burdur havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Burdur için açık havuz sezonu Haziran–Eylül, yılda 35 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/bursa-havuz-yapimi/",
+      "title": "Bursa Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Bursa havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Bursa için açık havuz sezonu Haziran–Eylül, yılda 23 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/canakkale-havuz-yapimi/",
+      "title": "Çanakkale Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Çanakkale havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Çanakkale için açık havuz sezonu Haziran–Eylül, yılda 15 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/cankiri-havuz-yapimi/",
+      "title": "Çankırı Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Çankırı havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Çankırı için açık havuz sezonu Haziran–Eylül, yılda 78 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/corum-havuz-yapimi/",
+      "title": "Çorum Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Çorum havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Çorum için açık havuz sezonu Haziran–Eylül, yılda 79 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/denizli-havuz-yapimi/",
+      "title": "Denizli Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Denizli havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Denizli için açık havuz sezonu Mayıs–Eylül, yılda 19 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/diyarbakir-havuz-yapimi/",
+      "title": "Diyarbakır Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Diyarbakır havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Diyarbakır için açık havuz sezonu Mayıs–Ekim, yılda 47 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/edirne-havuz-yapimi/",
+      "title": "Edirne Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Edirne havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Edirne için açık havuz sezonu Haziran–Eylül, yılda 44 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/elazig-havuz-yapimi/",
+      "title": "Elazığ Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Elazığ havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Elazığ için açık havuz sezonu Haziran–Eylül, yılda 74 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/erzincan-havuz-yapimi/",
+      "title": "Erzincan Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Erzincan havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Erzincan için açık havuz sezonu Haziran–Eylül, yılda 122 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/erzurum-havuz-yapimi/",
+      "title": "Erzurum Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Erzurum havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Erzurum için açık havuz sezonu Temmuz–Ağustos, yılda 159 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/eskisehir-havuz-yapimi/",
+      "title": "Eskişehir Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Eskişehir havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Eskişehir için açık havuz sezonu Temmuz–Eylül, yılda 83 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/gaziantep-havuz-yapimi/",
+      "title": "Gaziantep Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Gaziantep havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Gaziantep için açık havuz sezonu Haziran–Eylül, yılda 24 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/giresun-havuz-yapimi/",
+      "title": "Giresun Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Giresun havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Giresun için açık havuz sezonu kısa, yılda 17 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/gumushane-havuz-yapimi/",
+      "title": "Gümüşhane Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Gümüşhane havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Gümüşhane için açık havuz sezonu Temmuz–Ağustos, yılda 131 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/hakkari-havuz-yapimi/",
+      "title": "Hakkari Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Hakkari havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Hakkari için açık havuz sezonu Temmuz–Ağustos, yılda 143 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/hatay-havuz-yapimi/",
+      "title": "Hatay Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Hatay havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Hatay için açık havuz sezonu Mayıs–Ekim, yılda 3 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/isparta-havuz-yapimi/",
+      "title": "Isparta Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Isparta havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Isparta için açık havuz sezonu Temmuz–Eylül, yılda 63 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/mersin-havuz-yapimi/",
+      "title": "Mersin Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Mersin havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Mersin için açık havuz sezonu Haziran–Ekim, yılda 3 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/istanbul-havuz-yapimi/",
+      "title": "İstanbul Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "İstanbul havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). İstanbul için açık havuz sezonu Haziran–Ağustos, yılda 11 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/izmir-havuz-yapimi/",
+      "title": "İzmir Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "İzmir havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). İzmir için açık havuz sezonu Mayıs–Eylül, yılda 6 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/kars-havuz-yapimi/",
+      "title": "Kars Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Kars havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Kars için açık havuz sezonu Ağustos, yılda 167 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/kastamonu-havuz-yapimi/",
+      "title": "Kastamonu Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Kastamonu havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Kastamonu için açık havuz sezonu Temmuz–Ağustos, yılda 96 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/kayseri-havuz-yapimi/",
+      "title": "Kayseri Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Kayseri havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Kayseri için açık havuz sezonu Haziran–Eylül, yılda 84 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/kirklareli-havuz-yapimi/",
+      "title": "Kırklareli Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Kırklareli havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Kırklareli için açık havuz sezonu Haziran–Eylül, yılda 42 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/kirsehir-havuz-yapimi/",
+      "title": "Kırşehir Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Kırşehir havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Kırşehir için açık havuz sezonu Haziran–Eylül, yılda 78 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/kocaeli-havuz-yapimi/",
+      "title": "Kocaeli Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Kocaeli havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Kocaeli için açık havuz sezonu Haziran–Eylül, yılda 19 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/konya-havuz-yapimi/",
+      "title": "Konya Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Konya havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Konya için açık havuz sezonu Haziran–Eylül, yılda 76 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/kutahya-havuz-yapimi/",
+      "title": "Kütahya Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Kütahya havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Kütahya için açık havuz sezonu Temmuz–Eylül, yılda 88 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/malatya-havuz-yapimi/",
+      "title": "Malatya Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Malatya havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Malatya için açık havuz sezonu Haziran–Eylül, yılda 60 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/manisa-havuz-yapimi/",
+      "title": "Manisa Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Manisa havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Manisa için açık havuz sezonu Mayıs–Eylül, yılda 15 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/kahramanmaras-havuz-yapimi/",
+      "title": "Kahramanmaraş Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Kahramanmaraş havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Kahramanmaraş için açık havuz sezonu Haziran–Eylül, yılda 26 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/mardin-havuz-yapimi/",
+      "title": "Mardin Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Mardin havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Mardin için açık havuz sezonu Haziran–Eylül, yılda 47 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/mugla-havuz-yapimi/",
+      "title": "Muğla Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Muğla havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Muğla için açık havuz sezonu Haziran–Eylül, yılda 18 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/mus-havuz-yapimi/",
+      "title": "Muş Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Muş havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Muş için açık havuz sezonu Haziran–Eylül, yılda 103 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/nevsehir-havuz-yapimi/",
+      "title": "Nevşehir Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Nevşehir havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Nevşehir için açık havuz sezonu Temmuz–Eylül, yılda 93 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/nigde-havuz-yapimi/",
+      "title": "Niğde Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Niğde havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Niğde için açık havuz sezonu Temmuz–Ağustos, yılda 73 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/ordu-havuz-yapimi/",
+      "title": "Ordu Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Ordu havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Ordu için açık havuz sezonu Temmuz–Ağustos, yılda 11 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/rize-havuz-yapimi/",
+      "title": "Rize Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Rize havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Rize için açık havuz sezonu kısa, yılda 12 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/sakarya-havuz-yapimi/",
+      "title": "Sakarya Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sakarya havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Sakarya için açık havuz sezonu Haziran–Eylül, yılda 21 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/samsun-havuz-yapimi/",
+      "title": "Samsun Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Samsun havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Samsun için açık havuz sezonu Temmuz–Ağustos, yılda 8 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/siirt-havuz-yapimi/",
+      "title": "Siirt Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Siirt havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Siirt için açık havuz sezonu Haziran–Eylül, yılda 81 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/sinop-havuz-yapimi/",
+      "title": "Sinop Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sinop havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Sinop için açık havuz sezonu Temmuz–Ağustos, yılda 6 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/tekirdag-havuz-yapimi/",
+      "title": "Tekirdağ Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Tekirdağ havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Tekirdağ için açık havuz sezonu Haziran–Eylül, yılda 24 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/tokat-havuz-yapimi/",
+      "title": "Tokat Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Tokat havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Tokat için açık havuz sezonu Haziran–Eylül, yılda 66 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/trabzon-havuz-yapimi/",
+      "title": "Trabzon Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Trabzon havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Trabzon için açık havuz sezonu Ağustos, yılda 12 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/tunceli-havuz-yapimi/",
+      "title": "Tunceli Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Tunceli havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Tunceli için açık havuz sezonu Haziran–Eylül, yılda 89 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/sanliurfa-havuz-yapimi/",
+      "title": "Şanlıurfa Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Şanlıurfa havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Şanlıurfa için açık havuz sezonu Mayıs–Ekim, yılda 14 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/usak-havuz-yapimi/",
+      "title": "Uşak Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Uşak havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Uşak için açık havuz sezonu Haziran–Eylül, yılda 65 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/van-havuz-yapimi/",
+      "title": "Van Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Van havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Van için açık havuz sezonu Temmuz–Ağustos, yılda 126 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/yozgat-havuz-yapimi/",
+      "title": "Yozgat Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Yozgat havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Yozgat için açık havuz sezonu Temmuz–Ağustos, yılda 107 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/zonguldak-havuz-yapimi/",
+      "title": "Zonguldak Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Zonguldak havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Zonguldak için açık havuz sezonu Temmuz–Ağustos, yılda 11 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/aksaray-havuz-yapimi/",
+      "title": "Aksaray Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Aksaray havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Aksaray için açık havuz sezonu Haziran–Eylül, yılda 74 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/bayburt-havuz-yapimi/",
+      "title": "Bayburt Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Bayburt havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Bayburt için açık havuz sezonu Temmuz–Ağustos, yılda 155 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/karaman-havuz-yapimi/",
+      "title": "Karaman Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Karaman havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Karaman için açık havuz sezonu Haziran–Eylül, yılda 62 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/kirikkale-havuz-yapimi/",
+      "title": "Kırıkkale Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Kırıkkale havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Kırıkkale için açık havuz sezonu Haziran–Eylül, yılda 75 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/batman-havuz-yapimi/",
+      "title": "Batman Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Batman havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Batman için açık havuz sezonu Mayıs–Ekim, yılda 38 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/sirnak-havuz-yapimi/",
+      "title": "Şırnak Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Şırnak havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Şırnak için açık havuz sezonu Haziran–Eylül, yılda 83 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/bartin-havuz-yapimi/",
+      "title": "Bartın Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Bartın havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Bartın için açık havuz sezonu Haziran–Eylül, yılda 26 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/ardahan-havuz-yapimi/",
+      "title": "Ardahan Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Ardahan havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Ardahan için açık havuz sezonu kısa, yılda 176 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/igdir-havuz-yapimi/",
+      "title": "Iğdır Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Iğdır havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Iğdır için açık havuz sezonu Haziran–Eylül, yılda 83 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/yalova-havuz-yapimi/",
+      "title": "Yalova Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Yalova havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Yalova için açık havuz sezonu Haziran–Eylül, yılda 10 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/karabuk-havuz-yapimi/",
+      "title": "Karabük Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Karabük havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Karabük için açık havuz sezonu Haziran–Eylül, yılda 40 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/kilis-havuz-yapimi/",
+      "title": "Kilis Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Kilis havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Kilis için açık havuz sezonu Mayıs–Ekim, yılda 22 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/osmaniye-havuz-yapimi/",
+      "title": "Osmaniye Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Osmaniye havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Osmaniye için açık havuz sezonu Mayıs–Ekim, yılda 7 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/duzce-havuz-yapimi/",
+      "title": "Düzce Havuz Yapımı ve Havuz Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Düzce havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Düzce için açık havuz sezonu Temmuz–Ağustos, yılda 30 don günü; iklime uygun ekipman, süre ve keşif bilgisi."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-akincilar-havuz-yapimi/",
+      "title": "Sivas Akıncılar Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Akıncılar havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Akıncılar için açık havuz sezonu Temmuz–Ağustos, yılda 124 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-altinyayla-havuz-yapimi/",
+      "title": "Sivas Altınyayla Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Altınyayla havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Altınyayla için açık havuz sezonu Temmuz–Ağustos, yılda 129 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-divrigi-havuz-yapimi/",
+      "title": "Sivas Divriği Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Divriği havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Divriği için açık havuz sezonu Haziran–Eylül, yılda 77 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-dogansar-havuz-yapimi/",
+      "title": "Sivas Doğanşar Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Doğanşar havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Doğanşar için açık havuz sezonu Ağustos, yılda 122 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-gemerek-havuz-yapimi/",
+      "title": "Sivas Gemerek Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Gemerek havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Gemerek için açık havuz sezonu Haziran–Eylül, yılda 113 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-golova-havuz-yapimi/",
+      "title": "Sivas Gölova Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Gölova havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Gölova için açık havuz sezonu Temmuz–Ağustos, yılda 128 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-gurun-havuz-yapimi/",
+      "title": "Sivas Gürün Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Gürün havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Gürün için açık havuz sezonu Temmuz–Eylül, yılda 108 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-hafik-havuz-yapimi/",
+      "title": "Sivas Hafik Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Hafik havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Hafik için açık havuz sezonu Temmuz–Ağustos, yılda 132 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-imranli-havuz-yapimi/",
+      "title": "Sivas İmranlı Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas İmranlı havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). İmranlı için açık havuz sezonu Ağustos, yılda 152 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-kangal-havuz-yapimi/",
+      "title": "Sivas Kangal Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Kangal havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Kangal için açık havuz sezonu Temmuz–Ağustos, yılda 145 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-koyulhisar-havuz-yapimi/",
+      "title": "Sivas Koyulhisar Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Koyulhisar havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Koyulhisar için açık havuz sezonu Temmuz–Eylül, yılda 85 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-susehri-havuz-yapimi/",
+      "title": "Sivas Suşehri Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Suşehri havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Suşehri için açık havuz sezonu Temmuz–Eylül, yılda 82 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-sarkisla-havuz-yapimi/",
+      "title": "Sivas Şarkışla Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Şarkışla havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Şarkışla için açık havuz sezonu Temmuz–Eylül, yılda 127 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-ulas-havuz-yapimi/",
+      "title": "Sivas Ulaş Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Ulaş havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Ulaş için açık havuz sezonu Temmuz–Ağustos, yılda 122 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-yildizeli-havuz-yapimi/",
+      "title": "Sivas Yıldızeli Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Yıldızeli havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Yıldızeli için açık havuz sezonu Ağustos, yılda 123 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/sivas-zara-havuz-yapimi/",
+      "title": "Sivas Zara Havuz Yapımı ve Fiyatları 2026 | BMK Havuz",
+      "language": "tr",
+      "description": "Sivas Zara havuz yapımı: 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç). Zara için açık havuz sezonu Temmuz–Ağustos, yılda 120 don günü; Sivas merkezli ekip, hızlı keşif."
+    },
+    {
+      "url": "https://bmkhavuz.com/turkiye-havuz-yapimi/",
+      "title": "81 İlde Havuz Yapımı: İllere Göre Havuz Sezonu ve Fiyatları | BMK Havuz",
+      "language": "tr",
+      "description": "Türkiye’nin 81 ilinde havuz yapımı: her il için açık havuz sezonu, don günü, önerilen ekipman ve 2026 havuz fiyatı. 8×4 havuz 915 bin TL – 1,14 milyon TL (KDV hariç)."
+    },
+    {
+      "url": "https://bmkhavuz.com/villa-havuzu-yapimi/",
+      "title": "Villa Havuzu Yapımı ve Fiyatları 2026 – Ölçüler, Modeller | BMK Havuz",
+      "language": "tr",
+      "description": "Villa havuzu yapımı: 8×4 villa havuzu 915 bin TL – 1,14 milyon TL, 10×4 taşmalı villa havuzu 1,65 milyon TL – 2,06 milyon TL (KDV hariç). Bahçeye göre ölçü, form, kaplama ve süre; 3D tasarlayın."
+    },
+    {
+      "url": "https://bmkhavuz.com/otel-havuzu-yapimi/",
+      "title": "Otel Havuzu Yapımı – Butik Otel, Spa ve Kapalı Havuz | BMK Havuz",
+      "language": "tr",
+      "description": "Otel havuzu yapımı: taşmalı açık havuz, kapalı spa havuzu, sauna ve hamam anahtar teslim. 15×7 taşmalı otel havuzu 3,09 milyon TL – 3,85 milyon TL (KDV hariç). Ticari filtrasyon ve otomasyon."
+    },
+    {
+      "url": "https://bmkhavuz.com/site-havuzu-yapimi/",
+      "title": "Site Havuzu Yapımı – Konut Sitesi ve Rezidans Havuzları | BMK Havuz",
+      "language": "tr",
+      "description": "Site havuzu yapımı: konut sitesi, rezidans ve toplu konut projelerine çoklu havuz. 15×7 site havuzu 2,08 milyon TL – 2,58 milyon TL (KDV hariç). Double Comfort’ta 16, Elitra’da 5 havuz teslim ettik."
+    },
+    {
+      "url": "https://bmkhavuz.com/sus-havuzu-yapimi/",
+      "title": "Süs Havuzu ve Gölet Yapımı – Bahçe Havuzu, Şelale | BMK Havuz",
+      "language": "tr",
+      "description": "Süs havuzu ve gölet yapımı: bahçe, otel ve kamu alanları için dekoratif havuz, şelale ve su perdesi. 6 süs havuzu referansı; fiyat ölçü ve detaya göre keşifte belirlenir."
+    },
+    {
+      "url": "https://bmkhavuz.com/rehber/havuz-teklifi-karsilastirma/",
+      "title": "Havuz Teklifleri Neden Bu Kadar Farklı? Teklif Karşılaştırma Tablosu | BMK Havuz",
+      "language": "tr",
+      "description": "Aynı 8×4 havuz için 760 bin TL – 945 bin TL ile 1,98 milyon TL – 2,46 milyon TL arasında teklif almak normal mi? Fiyat farkını yaratan 10 kalem ve teklifleri doğru karşılaştırma tablosu."
+    },
+    {
+      "url": "https://bmkhavuz.com/gurbetci-havuz-yaptirma/",
+      "title": "Yurt Dışından Türkiye’de Havuz Yaptırmak – Gurbetçiler İçin Euro Fiyatlar | BMK Havuz",
+      "language": "tr",
+      "description": "Almanya, Hollanda, Belçika, Avusturya, Fransa’dan memleketinize havuz yaptırın: online 3D tasarım, WhatsApp ile görüntülü takip, yaz iznine teslim. 8×4 havuz ≈ 16.500 – 20.500 €."
+    },
+    {
+      "url": "https://bmkhavuz.com/de/",
+      "title": "Pool in der Türkei bauen lassen – Preise in Euro | BMK Havuz",
+      "language": "de",
+      "description": "Pool in der Türkei bauen lassen, aus Deutschland, Österreich oder der Schweiz: 3D-Planung online, Baufortschritt per WhatsApp-Video, Fertigstellung zum Sommerurlaub. 8×4-m-Pool ca. 16.500 – 20.500 €."
+    },
+    {
+      "url": "https://bmkhavuz.com/nl/",
+      "title": "Zwembad laten bouwen in Turkije – prijzen in euro | BMK Havuz",
+      "language": "nl",
+      "description": "Zwembad laten bouwen in Turkije vanuit Nederland of België: online 3D-ontwerp, bouw volgen via WhatsApp-video, klaar voor uw zomervakantie. Zwembad 8×4 m ca. 16.500 – 20.500 €."
+    },
+    {
+      "url": "https://bmkhavuz.com/en/",
+      "title": "Swimming Pool Construction in Turkey – Prices in Euros | BMK Havuz",
+      "language": "en",
+      "description": "Build a swimming pool in Turkey from abroad: online 3D design, progress via WhatsApp video, ready for your summer holiday. 8×4 m pool approx. 16,500 – 20,500 €. All 81 provinces."
+    },
+    {
+      "url": "https://bmkhavuz.com/rehber/",
+      "title": "Havuz Rehberi: Havuz Tipleri, Ölçüler, Kaplama, Bakım, Isıtma | BMK Havuz",
+      "language": "tr",
+      "description": "Havuz yaptırmak ve kullanmak isteyenler için kapsamlı rehber: havuz tipleri ve fiyatları, ölçüler, kaplama çeşitleri, su bakımı, filtre, ısıtma, kış bakımı ve il il havuz yapımı."
+    },
+    {
+      "url": "https://bmkhavuz.com/havuz-elektrik-tuketimi-hesaplama/",
+      "title": "Havuz pompası elektrik tüketimi hesaplama | BMK Havuz",
+      "language": "tr",
+      "description": "Pompanın çektiği güç, günlük çalışma süresi ve elektrik birim fiyatıyla havuzun aylık enerji tüketimini ve sezon giderini hesaplayın."
+    }
+  ],
+  "summary": "BMK Havuz, profesyonel saha ekibiyle Türkiye’nin 81 ilinde havuz yapımı ve montaj hizmeti verir. Havuz ekipmanlarımızı, filtrasyon sistemlerimizi ve kaplama ürünlerimizi Sivas merkezimizden Türkiye’nin her yerine ulaştırıyoruz.",
+  "sources": [
+    {
+      "name": "İlinize göre fiyat ve iklim",
+      "url": "https://bmkhavuz.com/turkiye-havuz-yapimi/"
+    },
+    {
+      "name": "Maliyeti hesaplayın",
+      "url": "https://bmkhavuz.com/havuz-fiyat-hesaplama/"
+    },
+    {
+      "name": "Tamamlanan projeler",
+      "url": "https://bmkhavuz.com/referanslar/"
+    },
+    {
+      "name": "Havuz pompası elektrik tüketimi hesaplama",
+      "url": "https://bmkhavuz.com/havuz-elektrik-tuketimi-hesaplama/"
+    }
+  ],
+  "provinces": {
+    "Sivas": "https://bmkhavuz.com/sivas-havuz-yapimi/",
+    "Adana": "https://bmkhavuz.com/adana-havuz-yapimi/",
+    "Adıyaman": "https://bmkhavuz.com/adiyaman-havuz-yapimi/",
+    "Afyonkarahisar": "https://bmkhavuz.com/afyonkarahisar-havuz-yapimi/",
+    "Ağrı": "https://bmkhavuz.com/agri-havuz-yapimi/",
+    "Amasya": "https://bmkhavuz.com/amasya-havuz-yapimi/",
+    "Ankara": "https://bmkhavuz.com/ankara-havuz-yapimi/",
+    "Antalya": "https://bmkhavuz.com/antalya-havuz-yapimi/",
+    "Artvin": "https://bmkhavuz.com/artvin-havuz-yapimi/",
+    "Aydın": "https://bmkhavuz.com/aydin-havuz-yapimi/",
+    "Balıkesir": "https://bmkhavuz.com/balikesir-havuz-yapimi/",
+    "Bilecik": "https://bmkhavuz.com/bilecik-havuz-yapimi/",
+    "Bingöl": "https://bmkhavuz.com/bingol-havuz-yapimi/",
+    "Bitlis": "https://bmkhavuz.com/bitlis-havuz-yapimi/",
+    "Bolu": "https://bmkhavuz.com/bolu-havuz-yapimi/",
+    "Burdur": "https://bmkhavuz.com/burdur-havuz-yapimi/",
+    "Bursa": "https://bmkhavuz.com/bursa-havuz-yapimi/",
+    "Çanakkale": "https://bmkhavuz.com/canakkale-havuz-yapimi/",
+    "Çankırı": "https://bmkhavuz.com/cankiri-havuz-yapimi/",
+    "Çorum": "https://bmkhavuz.com/corum-havuz-yapimi/",
+    "Denizli": "https://bmkhavuz.com/denizli-havuz-yapimi/",
+    "Diyarbakır": "https://bmkhavuz.com/diyarbakir-havuz-yapimi/",
+    "Edirne": "https://bmkhavuz.com/edirne-havuz-yapimi/",
+    "Elazığ": "https://bmkhavuz.com/elazig-havuz-yapimi/",
+    "Erzincan": "https://bmkhavuz.com/erzincan-havuz-yapimi/",
+    "Erzurum": "https://bmkhavuz.com/erzurum-havuz-yapimi/",
+    "Eskişehir": "https://bmkhavuz.com/eskisehir-havuz-yapimi/",
+    "Gaziantep": "https://bmkhavuz.com/gaziantep-havuz-yapimi/",
+    "Giresun": "https://bmkhavuz.com/giresun-havuz-yapimi/",
+    "Gümüşhane": "https://bmkhavuz.com/gumushane-havuz-yapimi/",
+    "Hakkari": "https://bmkhavuz.com/hakkari-havuz-yapimi/",
+    "Hatay": "https://bmkhavuz.com/hatay-havuz-yapimi/",
+    "Isparta": "https://bmkhavuz.com/isparta-havuz-yapimi/",
+    "Mersin": "https://bmkhavuz.com/mersin-havuz-yapimi/",
+    "İstanbul": "https://bmkhavuz.com/istanbul-havuz-yapimi/",
+    "İzmir": "https://bmkhavuz.com/izmir-havuz-yapimi/",
+    "Kars": "https://bmkhavuz.com/kars-havuz-yapimi/",
+    "Kastamonu": "https://bmkhavuz.com/kastamonu-havuz-yapimi/",
+    "Kayseri": "https://bmkhavuz.com/kayseri-havuz-yapimi/",
+    "Kırklareli": "https://bmkhavuz.com/kirklareli-havuz-yapimi/",
+    "Kırşehir": "https://bmkhavuz.com/kirsehir-havuz-yapimi/",
+    "Kocaeli": "https://bmkhavuz.com/kocaeli-havuz-yapimi/",
+    "Konya": "https://bmkhavuz.com/konya-havuz-yapimi/",
+    "Kütahya": "https://bmkhavuz.com/kutahya-havuz-yapimi/",
+    "Malatya": "https://bmkhavuz.com/malatya-havuz-yapimi/",
+    "Manisa": "https://bmkhavuz.com/manisa-havuz-yapimi/",
+    "Kahramanmaraş": "https://bmkhavuz.com/kahramanmaras-havuz-yapimi/",
+    "Mardin": "https://bmkhavuz.com/mardin-havuz-yapimi/",
+    "Muğla": "https://bmkhavuz.com/mugla-havuz-yapimi/",
+    "Muş": "https://bmkhavuz.com/mus-havuz-yapimi/",
+    "Nevşehir": "https://bmkhavuz.com/nevsehir-havuz-yapimi/",
+    "Niğde": "https://bmkhavuz.com/nigde-havuz-yapimi/",
+    "Ordu": "https://bmkhavuz.com/ordu-havuz-yapimi/",
+    "Rize": "https://bmkhavuz.com/rize-havuz-yapimi/",
+    "Sakarya": "https://bmkhavuz.com/sakarya-havuz-yapimi/",
+    "Samsun": "https://bmkhavuz.com/samsun-havuz-yapimi/",
+    "Siirt": "https://bmkhavuz.com/siirt-havuz-yapimi/",
+    "Sinop": "https://bmkhavuz.com/sinop-havuz-yapimi/",
+    "Tekirdağ": "https://bmkhavuz.com/tekirdag-havuz-yapimi/",
+    "Tokat": "https://bmkhavuz.com/tokat-havuz-yapimi/",
+    "Trabzon": "https://bmkhavuz.com/trabzon-havuz-yapimi/",
+    "Tunceli": "https://bmkhavuz.com/tunceli-havuz-yapimi/",
+    "Şanlıurfa": "https://bmkhavuz.com/sanliurfa-havuz-yapimi/",
+    "Uşak": "https://bmkhavuz.com/usak-havuz-yapimi/",
+    "Van": "https://bmkhavuz.com/van-havuz-yapimi/",
+    "Yozgat": "https://bmkhavuz.com/yozgat-havuz-yapimi/",
+    "Zonguldak": "https://bmkhavuz.com/zonguldak-havuz-yapimi/",
+    "Aksaray": "https://bmkhavuz.com/aksaray-havuz-yapimi/",
+    "Bayburt": "https://bmkhavuz.com/bayburt-havuz-yapimi/",
+    "Karaman": "https://bmkhavuz.com/karaman-havuz-yapimi/",
+    "Kırıkkale": "https://bmkhavuz.com/kirikkale-havuz-yapimi/",
+    "Batman": "https://bmkhavuz.com/batman-havuz-yapimi/",
+    "Şırnak": "https://bmkhavuz.com/sirnak-havuz-yapimi/",
+    "Bartın": "https://bmkhavuz.com/bartin-havuz-yapimi/",
+    "Ardahan": "https://bmkhavuz.com/ardahan-havuz-yapimi/",
+    "Iğdır": "https://bmkhavuz.com/igdir-havuz-yapimi/",
+    "Yalova": "https://bmkhavuz.com/yalova-havuz-yapimi/",
+    "Karabük": "https://bmkhavuz.com/karabuk-havuz-yapimi/",
+    "Kilis": "https://bmkhavuz.com/kilis-havuz-yapimi/",
+    "Osmaniye": "https://bmkhavuz.com/osmaniye-havuz-yapimi/",
+    "Düzce": "https://bmkhavuz.com/duzce-havuz-yapimi/"
+  },
+  "sitemap": "https://bmkhavuz.com/sitemap.xml",
+  "details": "https://bmkhavuz.com/llms-full.txt"
+}

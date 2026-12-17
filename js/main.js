@@ -138,7 +138,7 @@
   var secIO = new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('is-cur', a.getAttribute('href') === '#' + e.target.id); }); });
   }, { rootMargin: '-45% 0px -50% 0px' });
-  links.forEach(function (a) { var s = $(a.getAttribute('href')); s && secIO.observe(s); });
+  links.forEach(function (a) { var h = a.getAttribute('href'); var s = h.charAt(0) === '#' && $(h); s && secIO.observe(s); });
 
   /* ---------- kaydırınca belirme ---------- */
   var groups = [

@@ -1,0 +1,27 @@
+# BMK Havuz — robots.txt
+# Yapay zekâ asistanları için özet: https://bmkhavuz.com/llms.txt
+# Sayfaların Markdown eşleri: https://bmkhavuz.com/sitemap.md
+# Havuz fiyat API (OpenAPI): https://bmkhavuz.com/openapi.json
+
+# Havuz fiyat API'si yapay zekâ asistanlarının kullanıcılar adına kullanması için açıktır.
+
+User-agent: *
+Allow: /
+
+# Yapay zekâ arama ve asistan tarayıcıları (açıkça izinli)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: meta-externalagent
+User-agent: DuckAssistBot
+Allow: /
+
+Sitemap: https://bmkhavuz.com/sitemap.xml

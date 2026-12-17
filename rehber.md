@@ -1,0 +1,63 @@
+# Havuz rehberi
+
+> Havuz yaptırmak ve kullanmak isteyenler için kapsamlı rehber: havuz tipleri ve fiyatları, ölçüler, kaplama çeşitleri, su bakımı, filtre, ısıtma, kış bakımı ve il il havuz yapımı.
+
+Kaynak sayfa: https://bmkhavuz.com/rehber/ · Güncelleme: 2026-12-11 · Yayıncı: BMK Havuz (Sivas, Türkiye)
+
+BMK Havuz’un 2019’dan bu yana 70’ten fazla havuz projesinde edindiği bilgiyle hazırlanan rehberler. Fiyatlar BMK Havuz fiyat motoruyla hesaplanır ve sitedeki hesaplama aracıyla aynıdır.
+
+## Havuz tipleri
+
+- [Havuz Yapımı](https://bmkhavuz.com/havuz-yapimi/): Betonarme ve prefabrik havuz yapım süreci.
+- [Taşmalı Havuz](https://bmkhavuz.com/tasmali-havuz/): Taşmalı (ızgaralı) havuz nedir, nasıl çalışır, fiyatı ne kadar? 8×4 taşmalı havuz 1,24…
+- [Prefabrik Havuz](https://bmkhavuz.com/prefabrik-havuz/): Prefabrik (panel) havuz fiyatları: 6×3 640 bin TL – 795 bin TL, 8×4 835 bin TL – 1,04 milyon…
+- [Kapalı Havuz](https://bmkhavuz.com/kapali-havuz/): Kapalı havuz yapımı: nem alma, ısıtma, yoğuşma kontrolü ve fiyatlar
+- [Yarı Olimpik Havuz](https://bmkhavuz.com/yari-olimpik-havuz/): Yarı olimpik havuz ölçüleri (25 m), kulvar sayısı, derinlik ve yapım maliyeti
+- [Çocuk ve Bahçe Havuzu](https://bmkhavuz.com/cocuk-havuzu/): Çocuk havuzu ve küçük bahçe havuzu yapımı: 4×3 sığ havuz 530 bin TL – 660 bin TL, 5×3 oval…
+- [Villa Havuzu](https://bmkhavuz.com/villa-havuzu-yapimi/): Villa havuzu yapımı: 8×4 villa havuzu 915 bin TL – 1,14 milyon TL, 10×4 taşmalı villa havuzu…
+- [Otel Havuzu](https://bmkhavuz.com/otel-havuzu-yapimi/): Otel havuzu yapımı: taşmalı açık havuz, kapalı spa havuzu, sauna ve hamam anahtar teslim
+- [Site Havuzu](https://bmkhavuz.com/site-havuzu-yapimi/): Site havuzu yapımı: konut sitesi, rezidans ve toplu konut projelerine çoklu havuz
+- [Süs Havuzu ve Gölet](https://bmkhavuz.com/sus-havuzu-yapimi/): Süs havuzu ve gölet yapımı: bahçe, otel ve kamu alanları için dekoratif havuz, şelale ve su…
+
+## Fiyat ve hesaplama
+
+- [Havuz Fiyatları](https://bmkhavuz.com/havuz-fiyatlari/): Ölçü, sistem ve kaplamaya göre 2026 fiyat tabloları.
+- [Fiyat Hesaplama](https://bmkhavuz.com/havuz-fiyat-hesaplama/): Kendi havuzunuzun tahmini fiyatını hesaplayın.
+- [3D Havuz Tasarla](https://bmkhavuz.com/havuz-tasarim-programi/): Havuzunuzu 3D tasarlayın, hazır tasarımları açın.
+- [6×3 Havuz Fiyatı](https://bmkhavuz.com/havuz-fiyatlari/6x3-havuz-fiyati/): 6 × 3 m havuz fiyatı Aralık 2026: betonarme skimmerli 670 bin TL – 835 bin TL, taşmalı 940…
+- [7×3,5 Havuz Fiyatı](https://bmkhavuz.com/havuz-fiyatlari/7x3-5-havuz-fiyati/): 7 × 3,5 m havuz fiyatı Aralık 2026: betonarme skimmerli 790 bin TL – 985 bin TL, taşmalı…
+- [8×4 Havuz Fiyatı](https://bmkhavuz.com/havuz-fiyatlari/8x4-havuz-fiyati/): 8 × 4 m havuz fiyatı Aralık 2026: betonarme skimmerli 915 bin TL – 1,14 milyon TL, taşmalı…
+- [10×5 Havuz Fiyatı](https://bmkhavuz.com/havuz-fiyatlari/10x5-havuz-fiyati/): 10 × 5 m havuz fiyatı Aralık 2026: betonarme skimmerli 1,2 milyon TL – 1,5 milyon TL,…
+- [12×6 Havuz Fiyatı](https://bmkhavuz.com/havuz-fiyatlari/12x6-havuz-fiyati/): 12 × 6 m havuz fiyatı Aralık 2026: betonarme skimmerli 1,53 milyon TL – 1,9 milyon TL,…
+
+## Yapım, kullanım ve bakım
+
+- [Havuz Ölçüleri](https://bmkhavuz.com/rehber/havuz-olculeri/): Standart havuz ölçüleri: villa havuzu 8×4, 10×5; yarı olimpik 25×12,5; olimpik 50×25 m
+- [Havuz Kaplama Çeşitleri](https://bmkhavuz.com/rehber/havuz-kaplama-cesitleri/): Havuz kaplama çeşitleri karşılaştırması: liner, porselen 12×25, porselen 33×66, cam mozaik
+- [Havuz Suyu Bakımı](https://bmkhavuz.com/rehber/havuz-suyu-bakimi/): Havuz suyu nasıl bakılır? İdeal pH 7,2–7,6, serbest klor değerleri, alkalinite, haftalık…
+- [Havuz Isıtma](https://bmkhavuz.com/rehber/havuz-isitma/): Havuz nasıl ısıtılır? Isı pompası, güneş enerjisi, kazan ve örtü karşılaştırması
+- [Havuz Filtre Sistemi](https://bmkhavuz.com/rehber/havuz-filtre-sistemi/): Havuz filtrasyon sistemi: pompa, kum filtre, skimmer, dip süzgeci, nozullar, dezenfeksiyon…
+- [Havuz Kış Bakımı](https://bmkhavuz.com/rehber/havuz-kis-bakimi/): Havuz kışın nasıl korunur? Su seviyesi, tesisat drenajı, kış kimyasalı, kış örtüsü ve…
+- [Tuzlu Su (Tuz Klor) Havuz](https://bmkhavuz.com/rehber/tuzlu-su-havuz/): Tuzlu su havuzu nedir, tuz klor jeneratörü nasıl çalışır? Avantajları, dezavantajları ve 8×4…
+- [Havuz Yaptırırken Dikkat Edilecekler](https://bmkhavuz.com/rehber/havuz-yaptirirken-dikkat-edilmesi-gerekenler/): Havuz yaptırmadan önce kontrol listesi: zemin etüdü, statik proje, yalıtım, kaplama,…
+- [Havuz Ruhsatı ve İzin](https://bmkhavuz.com/rehber/havuz-ruhsati/): Bahçeye veya villaya havuz yapmak için ruhsat gerekir mi? Yüzme havuzu ve süs havuzu farkı,…
+- [Havuzun Aylık Gideri](https://bmkhavuz.com/rehber/havuz-isletme-maliyeti/): Bir havuzun aylık işletme gideri nedir? Pompa elektrik tüketimi (kWh), su tamamlama,…
+- [Havuz Güvenliği](https://bmkhavuz.com/rehber/havuz-guvenligi/): Ev ve site havuzlarında güvenlik önlemleri: havuz çiti, güvenlik örtüsü, alarm, kaymaz…
+- [Havuz Teklifi Karşılaştırma](https://bmkhavuz.com/rehber/havuz-teklifi-karsilastirma/): Aynı 8×4 havuz için 760 bin TL – 945 bin TL ile 1,98 milyon TL – 2,46 milyon TL arasında…
+
+## Havuz yaptığımız iller
+
+- [Sivas Havuz Yapımı](https://bmkhavuz.com/sivas-havuz-yapimi/): Merkez ve tüm ilçelerde havuz, sauna, hamam.
+- [81 İlde Havuz Yapımı](https://bmkhavuz.com/turkiye-havuz-yapimi/): İllere göre havuz sezonu, don günü, önerilen ekipman ve fiyat.
+
+## Kendi havuzunuzun fiyatını görün
+
+- 3D tasarlayıcı: https://bmkhavuz.com/#tasarla
+- Telefon: +90 346 226 26 56
+- WhatsApp: https://wa.me/905076855835
+- E-posta: info@bmkhavuz.com
+
+---
+
+BMK Havuz · Gültepe Mah. Metanet Sok. Toptancılar Sitesi No:1, 58080 Merkez / Sivas · +90 346 226 26 56 · info@bmkhavuz.com · https://bmkhavuz.com/
+Fiyatlar KDV hariç ve tahminidir; kesin fiyat ücretsiz keşif sonrası yazılı teklifle verilir.

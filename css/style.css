@@ -423,7 +423,8 @@ textarea.in{resize:vertical}
 
 /* ---------- footer ---------- */
 .foot{background:#071726;color:#9FB6CC;padding:56px 0 110px}
-.foot__in{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
+.foot__in{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:28px 48px;align-items:center}
+.foot__nav{justify-content:flex-end;row-gap:12px}
 .foot__tag{margin:10px 0 0;font-size:14px}
 .foot__nav{display:flex;flex-wrap:wrap;gap:22px}
 .foot__nav a{text-decoration:none;font-weight:600;font-size:14px;color:#D8E6F1}
