@@ -10,7 +10,9 @@
 
   /* ---------- açılış (loader) ---------- */
   var loader = $('#loader'), lf = $('#loaderFill'), lp = $('#loaderPct'), hero = $('.hero');
-  var lg = $('#logoFill'); var t0 = performance.now(), done = false, heroImg = $('.hero__media img');
+  var lg = $('#logoFill'), vid = $('#loaderVid'), heroImg = $('.hero__media img');
+  var done = false, progress = 0, lastMove = performance.now(), fillStart = null;
+  var fillDuration = reduce ? 600 : 2400;
   function finish() {
     if (done) return; done = true;
     document.documentElement.classList.add('is-loaded');
@@ -18,21 +20,42 @@
     setTimeout(function () { hero && hero.classList.add('is-in'); }, 250);
     setTimeout(function () { loader && loader.remove(); }, 1400);
   }
-  var vid = $('#loaderVid'), vidOn = false, reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (vid && !reduce) {
+  // Video engellenirse veya durursa aynı seviyeden devam et. Geç gelen video başa sarmasın.
+  function startFill() {
+    if (done || fillStart !== null) return;
+    fillStart = performance.now() - progress * fillDuration;
+    if (vid) vid.pause();
+    if (lg) lg.classList.add(reduce ? 'is-full' : 'is-filling');
+  }
+  if (!vid || reduce) startFill();
+  else {
+    vid.muted = true;
+    vid.playsInline = true;
     vid.playbackRate = 1.15;
-    vid.addEventListener('playing', function () { vidOn = true; lg && lg.classList.add('is-video'); });
-    vid.addEventListener('ended', function () { lg && lg.classList.add('is-full'); });
-    var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {});
-  } else if (lg) lg.classList.add('is-full');
+    vid.addEventListener('error', startFill);
+    vid.addEventListener('playing', function () {
+      if (done || fillStart !== null) vid.pause();
+    });
+    var playLogo = vid.play();
+    if (playLogo) playLogo.catch(startFill);
+  }
   (function tick() {
     if (done) return;
-    var el = performance.now() - t0, k;
-    if (vidOn && vid.duration) k = vid.ended ? 1 : Math.min(1, vid.currentTime / vid.duration);
-    else if (el < 900 && vid && !reduce) k = 0;               // videonun başlamasını bekle
-    else { k = Math.min(1, (el - (reduce ? 0 : 900)) / 1900); if (lg && k > .15) lg.classList.add('is-full'); } // video yoksa: iki kare arası geçiş
-    var ready = heroImg && heroImg.complete;
-    var p = Math.round((ready ? k : Math.min(k, .92)) * 100);
+    var now = performance.now();
+    if (fillStart === null && progress < 1) {
+      var position = vid.ended ? 1 : vid.currentTime / vid.duration;
+      if (position > progress && vid.readyState >= 2) {
+        if (!progress && lg) lg.classList.add('is-video');
+        progress = Math.min(1, position);
+        lastMove = now;
+      } else if (now - lastMove >= 900) startFill();
+    }
+    if (fillStart !== null) {
+      progress = Math.min(1, Math.max(progress, (now - fillStart) / fillDuration));
+      if (lg && !reduce) lg.style.setProperty('--fill', (24 + progress * 73) + '%');
+    }
+    var ready = !heroImg || heroImg.complete;
+    var p = Math.round((ready ? progress : Math.min(progress, .92)) * 100);
     if (lf) lf.style.transform = 'scaleX(' + p / 100 + ')'; if (lp) lp.textContent = p;
     if (p >= 100) return setTimeout(finish, 450);
     requestAnimationFrame(tick);

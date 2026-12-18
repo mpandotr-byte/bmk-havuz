@@ -1,10 +1,9 @@
 // =====================================================================
 // BMK Havuz — 3D Havuz Tasarlayıcı + canlı fiyat
 // =====================================================================
-import * as THREE from 'three';
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
-import { PoolWorld, FINISHES, COPINGS, COPING_TONES, LED_COLORS, outline, offsetPoly, perimeter, area } from './pool-engine.js?v=15';
+import { FINISHES, COPINGS, COPING_TONES, LED_COLORS } from './pool-catalog.js';
+import { geoOf, ledCountOf } from './pool-geo.js';
+import { createPlan } from './pool-plan.js';
 import { priceOf, weeks, tl, tlShort, EXTRA_LABELS } from './pricing.js?v=3';
 
 const WA_NUMBER = '905076855835';
@@ -81,59 +80,27 @@ function renderSwatches(keep) {
   $$('input[name=color]', box).forEach(e => { e.checked = e.value === pick; });
 }
 
-/* ---------------- geometri ölçüleri ---------------- */
-function geoOf(c) {
-  const out = outline(c.shape, c.len, c.wid);
-  const gut = c.system === 'overflow' ? .24 : 0;
-  const A = area(out), P = perimeter(out), avgD = (c.dmin + c.dmax) / 2;
-  const r2 = offsetPoly(out, gut + .33), r3 = offsetPoly(out, gut + .33 + c.deck);
-  return { A, P, V: A * avgD, S: A + P * avgD, Pc: perimeter(offsetPoly(out, gut + .17)), Ad: area(r3) - area(r2), Aexc: area(offsetPoly(out, .5)) };
+/* Fiyat ve malzeme seçenekleri WebGL'den bağımsız çalışır. */
+let world, started = false;
+const stage = $('#pool3d');
+const pressed = id => $(id).getAttribute('aria-pressed') === 'true';
+function usePlan(error) {
+  console.warn('3B görünüm kullanılamıyor, ölçekli plana geçildi.', error);
+  world?.dispose();
+  world = createPlan(stage);
+  rebuild(true);
 }
-function ledCountOf(c) { return c.ex.has('led') ? Math.max(2, Math.ceil(perimeter(outline(c.shape, c.len, c.wid)) / 6)) : 0; }
-
-/* ---------------- 3D ---------------- */
-let world, controls, labelRenderer, camAnim = null, visible = true, started = false;
-function init3D() {
-  if (started) return; started = true;
-  const el = $('#pool3d');
+async function init3D() {
+  if (started) return;
+  started = true;
   try {
-    world = new PoolWorld(el, { labels: CSS2DObject, umbrella: false, rich: true, adaptive: !/q=max/.test(location.search) });
-  } catch (e) {
-    $('#cfgLoading').innerHTML = '3D önizleme bu cihazda desteklenmiyor. Fiyat hesaplayıcı çalışmaya devam eder.'; return;
-  }
-  labelRenderer = new CSS2DRenderer();
-  labelRenderer.domElement.style.cssText = 'position:absolute;inset:0;pointer-events:none';
-  el.appendChild(labelRenderer.domElement); world.labelRenderer = labelRenderer;
-  controls = new OrbitControls(world.camera, world.renderer.domElement);
-  controls.enableDamping = true; controls.dampingFactor = .08; controls.maxPolarAngle = Math.PI * .495; controls.minDistance = 4; controls.maxDistance = 90;
-  controls.autoRotate = true; controls.autoRotateSpeed = .25;
-  controls.addEventListener('start', () => { controls.autoRotate = false; camAnim = null; });
-  new ResizeObserver(() => world.resize()).observe(el);
-  new IntersectionObserver(([e]) => visible = e.isIntersecting, { rootMargin: '100px' }).observe(el);
-  rebuild(true); setView('persp', true); window.__bmkQ = () => world.qLevel;
-  $('#cfgLoading').classList.add('is-done');
-  const loop = () => {
-    requestAnimationFrame(loop);
-    if (!visible || document.hidden) return;
-    if (camAnim) {
-      const k = Math.min(1, (performance.now() - camAnim.t0) / 900), e = 1 - Math.pow(1 - k, 3);
-      world.camera.position.lerpVectors(camAnim.p0, camAnim.p1, e); controls.target.lerpVectors(camAnim.q0, camAnim.q1, e);
-      if (k >= 1) camAnim = null;
-    }
-    controls.update(); world.tick();
-  };
-  loop();
+    const { createViewer } = await import('./pool-view.js?v=5');
+    world = createViewer(stage, usePlan);
+    rebuild(true);
+    world.setNight(pressed('#dayNight'), true);
+  } catch (error) { usePlan(error); }
 }
-function setView(v, instant) {
-  if (!world) return;
-  const asp = world.camera.aspect, zk = asp < 1.4 ? Math.pow(1.4 / asp, 1.05) : 1;
-  const R = (world.radius() + 1) * zk, tgt = new THREE.Vector3(0, -.3, 0);
-  const pos = { persp: new THREE.Vector3(R * .95, R * .42 + 2.2, R * 1.45), top: new THREE.Vector3(0.01, R * 2.5 + 5, 0.01), eye: new THREE.Vector3(R * .55 + 1.5, 1.65, R * 1.0 + 2.5) }[v];
-  if (v === 'eye') tgt.set(0, .5, -1); if (v === 'persp') tgt.set(0, .2, -.8);
-  controls.autoRotate = v === 'persp';
-  if (instant) { world.camera.position.copy(pos); controls.target.copy(tgt); return; }
-  camAnim = { t0: performance.now(), p0: world.camera.position.clone(), p1: pos, q0: controls.target.clone(), q1: tgt };
-}
+function setView(key) { world?.setView(key); }
 
 /* ---------------- gerçekçi şablon görselleri ---------------- */
 const PHOTO_NAMES = { villa: 'Villa 8×4', infinity: 'Taşmalı 10×4', kids: 'Bahçe 5×3', site: 'Site 15×7', semi: 'Yarı olimpik 25×12,5' };
@@ -161,7 +128,7 @@ function setPreset(key, show) {
 }
 
 /* ---------------- yeniden hesap ---------------- */
-let lastSig = '', lastTotal = 0, pending = false, lastRadius = 0;
+let lastSig = '', lastTotal = 0, pending = false;
 function rebuild(force) {
   let c = readCfg();
   // kurallar
@@ -188,7 +155,7 @@ function rebuild(force) {
   $('#fVol').textContent = Math.round(geo.V).toLocaleString('tr-TR') + ' m³';
   $('#fClad').textContent = Math.round(geo.S).toLocaleString('tr-TR') + ' m²';
   $('#fTime').textContent = `${wk[0]}–${wk[1]} hafta`;
-  $('#ledCount').textContent = `${Math.max(2, Math.ceil(perimeter(outline(c.shape, c.len, c.wid)) / 6))} adet · ölçüye göre`;
+  $('#ledCount').textContent = `${Math.max(2, Math.ceil(geo.P / 6))} adet · ölçüye göre`;
   // ekstra fiyat etiketleri
   const cAll = Object.assign({}, c, { ex: new Set(Object.keys(EXTRA_LABELS)) });
   const allEx = priceOf(cAll, geo, Math.max(2, Math.ceil(geo.P / 6))).extras;
@@ -203,10 +170,11 @@ function rebuild(force) {
   window.__bmkLast = { c, geo, pr, wk, rangeTxt, code };
 
   // 3D — yalnızca görsel imza değişince
-  const sig = JSON.stringify([c.shape, c.len, c.wid, c.dmin, c.dmax, c.place, c.system, c.steps, c.finish, c.color, c.coping, c.copingc, c.deck, [...c.ex].sort(), c.ledc]);
+  const sig = JSON.stringify([c.shape, c.len, c.wid, c.dmin, c.dmax, c.place, c.system, c.steps, c.finish, c.color, c.coping, c.copingc, c.deck, ['led','heat','cover','jet','fall','robot'].filter(k => c.ex.has(k)), c.ex.has('led') && c.ledc]);
   if (world && (force || sig !== lastSig)) {
-    lastSig = sig; world.build(c); world.setLabelsVisible($('#dimToggle').getAttribute('aria-pressed') === 'true');
-    const R = world.radius(); if (Math.abs(R - lastRadius) > 1.5 && lastRadius) setView(document.querySelector('.tbtn.is-on')?.dataset.view || 'persp'); lastRadius = R;
+    lastSig = sig;
+    world.build(c, force);
+    world.setLabelsVisible(pressed('#dimToggle'));
   }
 }
 function schedule() { if (pending) return; pending = true; requestAnimationFrame(() => { pending = false; rebuild(); }); }
@@ -237,7 +205,10 @@ function goStep(n) {
   $('#nextStep').style.visibility = step === 4 ? 'hidden' : 'visible';
   $('#nextStep').textContent = step === 3 ? 'Fiyatı gör →' : 'Devam →';
   const panel = $('.cfg__panel'); const top = panel.getBoundingClientRect().top;
-  if (top < 0 || top > innerHeight * .6) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  const preview = $('.cfg__stage');
+  const covered = getComputedStyle(preview).position === 'sticky' && preview.getBoundingClientRect().right > panel.getBoundingClientRect().left;
+  if (top < (covered ? preview.getBoundingClientRect().bottom : 0) || top > innerHeight * .6)
+    panel.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
 }
 
 /* ---------------- paylaş / URL ---------------- */
@@ -282,7 +253,6 @@ function validate() {
 /* ---------------- olaylar ---------------- */
 form.addEventListener('input', e => {
   const n = e.target.name, F = form.elements;
-  if (n === 'finish') renderSwatches();
   // derin uç hiçbir zaman sığ uçtan sığ olamaz: hangisi oynatılırsa diğeri onu izler
   if (n === 'dmin' && +F.dmin.value > +F.dmax.value) F.dmax.value = F.dmin.value;
   if (n === 'dmax' && +F.dmax.value < +F.dmin.value) F.dmin.value = Math.max(+F.dmin.min, +F.dmax.value);
@@ -304,7 +274,6 @@ $$('input[type=range]', form).forEach(r => {
 });
 $$('#presets .chip').forEach(b => b.addEventListener('click', () => {
   writeCfg(PRESETS[b.dataset.preset]); rebuild();
-  if (world) { $$('.tbtn[data-view]').forEach(x => x.classList.toggle('is-on', x.dataset.view === 'persp')); setView('persp'); }
   setPreset(b.dataset.preset, false);
 }));
 $$('.step').forEach(b => b.addEventListener('click', () => goStep(+b.dataset.step)));
@@ -356,6 +325,15 @@ window.bmkQuick = {
 };
 document.dispatchEvent(new Event('bmk:quick'));
 // 3D'yi bölüm görünür olmaya yaklaşınca başlat (ilk açılışı hızlı tutar)
-const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { init3D(); io.disconnect(); } }, { rootMargin: '600px' });
-io.observe($('#pool3d'));
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => {
+    if (entries.some(e => e.isIntersecting)) { init3D(); io.disconnect(); }
+  }, { rootMargin: '600px' });
+  io.observe($('#pool3d'));
+  // Dar ekranda sabit iletişim düğmeleri form alanlarını örtmesin.
+  const panelObserver=new IntersectionObserver(([entry])=>{
+    document.body.classList.toggle('is-configuring',entry.isIntersecting);
+  },{rootMargin:'-80px 0px 0px'});
+  panelObserver.observe($('.cfg__app'));
+} else init3D();
 if (fromHash) init3D();
